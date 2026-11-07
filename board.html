@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Доска направления МТС 5G</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Доска направления: строка = один вопрос, карточка = один вариант с кодом (1А, 1Б...). Клиент отвечает кодами. Стиль - как winter.html. */
+:root {
+  --bg: #f3f2ef; --surface: #e8e6e1; --fg: #1b1c1e; --muted: #5f5d58;
+  --line: #d3d0c9; --accent: #d2601a; --gold: #a87a16;
+  --display: "Unbounded", "Onest", system-ui, sans-serif;
+  --body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #131416; --surface: #1c1d20; --fg: #ecebe7; --muted: #9c9a94;
+    --line: #2c2d31; --accent: #f08236; --gold: #e0b450; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #131416; --surface: #1c1d20; --fg: #ecebe7; --muted: #9c9a94;
+  --line: #2c2d31; --accent: #f08236; --gold: #e0b450; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 48px max(16px, env(safe-area-inset-right, 0px)) 72px max(16px, env(safe-area-inset-left, 0px)); display: grid; gap: 64px; }
+h1, h2 { font-family: var(--display); font-weight: 600; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h1 { font-size: clamp(28px, 4.6vw, 48px); line-height: 1.1; }
+h2 { font-size: clamp(20px, 2.4vw, 26px); line-height: 1.25; }
+p { margin: 0; max-width: 66ch; }
+.label { font-family: var(--mono); font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+header { display: grid; gap: 20px; }
+.lead { font-size: clamp(18px, 2vw, 20px); max-width: 62ch; }
+.how { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px 32px; border-top: 1px solid var(--line); padding-top: 20px; }
+.how b { display: block; font-weight: 600; margin-bottom: 2px; }
+section.row { display: grid; gap: 18px; }
+.row-head { display: grid; gap: 6px; }
+.row-head .num { font-family: var(--mono); color: var(--accent); font-size: 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+figure { margin: 0; display: grid; gap: 10px; align-content: start; }
+.frame { aspect-ratio: 16 / 9; background: var(--surface); border-radius: 6px; overflow: hidden; position: relative; }
+.frame img { width: 100%; height: 100%; object-fit: cover; }
+.frame.empty { border: 1.5px dashed var(--line); display: grid; place-items: center; padding: 16px; text-align: center; color: var(--muted); font-size: 14px; }
+.code { position: absolute; top: 10px; left: 10px; font-family: var(--mono); font-weight: 500; font-size: 14px; background: var(--bg); color: var(--fg); padding: 2px 8px; border-radius: 4px; }
+.frame.empty .code { position: static; margin-bottom: 8px; display: inline-block; }
+figcaption { font-size: 15.5px; color: var(--muted); }
+figcaption b { color: var(--fg); font-weight: 600; }
+.note { font-size: 15px; color: var(--muted); border-left: 3px solid var(--gold); padding-left: 12px; max-width: 70ch; }
+footer { border-top: 1px solid var(--line); padding-top: 24px; display: grid; gap: 12px; }
+.answer { font-family: var(--mono); font-size: 15px; background: var(--surface); padding: 14px 16px; border-radius: 6px; overflow-wrap: anywhere; }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="label">МТС 5G · авторская часть · доска направления · 09.11</span>
+    <h1>Мир будущего, тёплый момент дома</h1>
+    <p class="lead">Собрал по вашей обратной связи доску: в каждой строке один вопрос и два-три варианта. Отметьте по одному варианту в строке - отмеченное считаем согласованным, и ролик я собираю строго по доске.</p>
+    <div class="how">
+      <p><b>Как ответить</b>Одним сообщением, кодами: например «1Б, 2А, 3Б...». Если вариант нужен с правкой - код и одна строка, что поменять.</p>
+      <p><b>Срок</b>Ответ до обеда вторника 10.11 - тогда отгрузка в среду 11.11 в силе. Позже - дата сдвигается на столько же.</p>
+      <p><b>Что это за кадры</b>Доска показывает направление, а не точный кадр. В видео детали будут отличаться, а уровень будущего, свет, ровер и сюжет - как отмечено здесь.</p>
+    </div>
+  </header>
+
+  <section class="row">
+    <div class="row-head">
+      <span class="num">1 · уровень будущего</span>
+      <h2>Насколько далеко в будущее</h2>
+      <p>Главный вопрос, от него зависят город, логцентр и транспорт.</p>
+    </div>
+    <div class="cards">
+      <figure><div class="frame" data-new="board/new/1a-near.png" data-desc="Москва через 3-5 лет"><span class="code">1А</span></div>
+        <figcaption><b>Через 3-5 лет.</b> Узнаваемая Москва, новое - в деталях: роверы, чистые фасады, мягкий свет.</figcaption></figure>
+      <figure><div class="frame" data-new="board/new/1b-2035.png" data-desc="Москва 2035"><span class="code">1Б</span></div>
+        <figcaption><b>2035.</b> Новые кварталы рядом со старыми, стекло и свет в фасадах, транспорт без водителя. Без неона.</figcaption></figure>
+      <figure><div class="frame" data-new="board/new/1c-cinema.png" data-desc="Как в кино"><span class="code">1В</span></div>
+        <figcaption><b>Как в кино.</b> Город, которого пока нет. Это дальше брифа - берём только с вашим письменным ок.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="row-head">
+      <span class="num">2 · логцентр</span>
+      <h2>Где ровер получает подарок</h2>
+      <p>2-3 секунды в начале ролика.</p>
+    </div>
+    <div class="cards">
+      <figure><div class="frame"><img src="board/now/logcenter.jpg" alt="Светлый зал логцентра с ёлкой, как в прошлой версии"><span class="code">2А</span></div>
+        <figcaption><b>Как в прошлой версии.</b> Светлый зал, ёлка, ряды роверов.</figcaption></figure>
+      <figure><div class="frame" data-new="board/new/2b-logcenter.png" data-desc="Логцентр будущего"><span class="code">2Б</span></div>
+        <figcaption><b>Логцентр будущего.</b> Автоматическая линия, манипулятор кладёт коробку в ровер. Холодный свет, одна тёплая деталь - подарок.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="row-head">
+      <span class="num">3 · ровер</span>
+      <h2>Характер ровера</h2>
+      <p>Силуэт остаётся тем же в обоих вариантах.</p>
+    </div>
+    <div class="cards">
+      <figure><div class="frame"><img src="board/now/rover-close.jpg" alt="Белый ровер с глазами-экранами"><span class="code">3А</span></div>
+        <figcaption><b>Как сейчас.</b> Дружелюбный, глаза-экраны.</figcaption></figure>
+      <figure><div class="frame" data-new="board/new/3b-rover-strict.png" data-desc="Ровер строже, тот же силуэт"><span class="code">3Б</span></div>
+        <figcaption><b>Строже.</b> Тот же силуэт, вместо глаз - тонкая световая полоса, материалы ближе к технике, чем к игрушке.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="row-head">
+      <span class="num">4 · город и транспорт</span>
+      <h2>Улица, по которой едет ровер</h2>
+    </div>
+    <div class="cards">
+      <figure><div class="frame"><img src="board/now/street.jpg" alt="Ровер на заснеженной исторической улице"><span class="code">4А</span></div>
+        <figcaption><b>Как в прошлой версии.</b> Историческая улица, зимний вечер.</figcaption></figure>
+      <figure><div class="frame" data-new="board/new/4b-street.png" data-desc="Улица будущего с транспортом"><span class="code">4Б</span></div>
+        <figcaption><b>Улица будущего.</b> Своя полоса для роверов, беспилотный транспорт рядом, город сам открывает дорогу.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="row-head">
+      <span class="num">5 · квартира</span>
+      <h2>Дом, куда приезжает подарок</h2>
+      <p>Мир за окном холодный и технологичный, внутри тепло - это контраст из вашей обратной связи от 26.10.</p>
+    </div>
+    <div class="cards">
+      <figure><div class="frame"><img src="board/now/girl-gift.jpg" alt="Девочка достаёт подарок из окна доставки"><span class="code">5А</span></div>
+        <figcaption><b>Как в прошлой версии.</b> Новогодняя квартира, окно доставки в стене.</figcaption></figure>
+      <figure><div class="frame" data-new="board/new/5b-apartment.png" data-desc="Тёплая квартира, за окном город будущего"><span class="code">5Б</span></div>
+        <figcaption><b>Тёплый дом в мире будущего.</b> Та же сцена, за окном город уровня из строки 1, Новый год - деталями.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="row">
+    <div class="row-head">
+      <span class="num">6 · девочка и шарик</span>
+      <h2>Это оставляем как есть?</h2>
+      <p>По этим двум пунктам я понял, что всё ок. Если нет - напишите, что поменять.</p>
+    </div>
+    <div class="cards">
+      <figure><div class="frame"><img src="board/now/girl-face.jpg" alt="Девочка смеётся"><span class="code">6А</span></div>
+        <figcaption><b>Девочка.</b> Тёплый момент, реакция на подарок.</figcaption></figure>
+      <figure><div class="frame"><img src="board/now/ball.jpg" alt="Золотой шарик с крыльями на ёлке"><span class="code">6Б</span></div>
+        <figcaption><b>Золотой шарик с крыльями.</b> Прилетает сам и садится на ёлку.</figcaption></figure>
+    </div>
+    <p class="note">Ответ по строке 6: «6 ок» или «6 - правка: ...».</p>
+  </section>
+
+  <footer>
+    <h2>Пример ответа</h2>
+    <p class="answer">1Б, 2Б, 3А, 4Б, 5Б, 6 ок</p>
+    <p>После вашего ответа собираю ролик строго по отмеченному. Изменения сверх доски - уже новая задача.</p>
+  </footer>
+</div>
+
+<script>
+// Новые кадры подставляются, когда файл появился в board/new/; пока его нет - пунктирная заглушка с описанием.
+document.querySelectorAll('.frame[data-new]').forEach(function (el) {
+  var img = new Image();
+  img.alt = el.dataset.desc;
+  img.onload = function () { el.insertBefore(img, el.firstChild); };
+  img.onerror = function () {
+    el.classList.add('empty');
+    var d = document.createElement('div');
+    d.textContent = el.dataset.desc + ' - кадр в работе';
+    el.appendChild(d);
+  };
+  img.src = el.dataset.new;
+});
+</script>
