@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Финал МТС раунд 5</title>
+<style>
+:root{--bg:#f6f6f4;--ink:#1d1d1b;--mute:#777;--cl:#c4161c;--me:#1f7a3d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,Segoe UI,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:#1d1d1b;color:#fff;padding:12px 16px}header b{font-size:17px}header span{color:#bbb;margin-left:10px;font-size:14px}
+header button{margin-left:10px;border:0;border-radius:6px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+.disc{margin:16px;padding:12px 14px;background:#fff;border-left:4px solid var(--cl);border-radius:6px;font-size:15px}
+h2{margin:26px 16px 10px;font-size:19px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px;padding:0 16px 8px}
+.c{background:#fff;border-radius:8px;overflow:hidden}.c.drop{opacity:.4}
+.img{aspect-ratio:16/9;background:#e8e8e8;cursor:zoom-in;display:flex}.img img{width:100%;height:100%;object-fit:contain}
+.meta{padding:8px 10px;font-size:14px}.meta b{display:block}.note{color:var(--mute);font-size:13px}
+.dec{display:flex;gap:6px;margin-top:6px}.dec button{border:1px solid #bbb;background:#fff;border-radius:6px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
+.dec button.d.on{background:#555;color:#fff;border-color:#555}
+.c textarea{width:100%;margin-top:6px;font:inherit;font-size:13px;border:1px solid #ccc;border-radius:6px;padding:4px 6px;resize:vertical;min-height:30px}
+#lb{position:fixed;inset:0;background:rgba(20,20,20,.95);display:none;z-index:10;flex-direction:column}#lb.on{display:flex}
+#lb .ph{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;background:#e8e8e8}#lb img{max-width:100%;max-height:100%}
+#lb .bar{color:#fff;padding:10px 16px}
+@media (max-width:420px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<header><b>Финал, МТС раунд 5</b><span id="cnt"></span><span id="dc"></span><button id="cp">Скопировать замечания</button><br><span>Клик - крупно, ← → листать, Esc - закрыть. «Убрать» и комментарий сохраняются в этом браузере сами.</span></header>
+<div class="disc"><b>Это примерный подбор, а не стайлфреймы из ролика.</b> Кадры в ролике не будут один в один: здесь мы отбираем, что нравится и что нет, какие элементы подходят - ровер, техника, город, квартира, приборы. Ролик собирается уже из этого.</div>
+<main id="m"></main>
+<div id="lb"><div class="ph"><img id="li"></div><div class="bar" id="ll"></div></div>
+<script>
+const F=/*FINAL*/[];
+let D={};try{D=JSON.parse(localStorage.getItem('mts-final-r5-dec')||'{}')}catch(e){}
+function saveD(){try{localStorage.setItem('mts-final-r5-dec',JSON.stringify(D))}catch(e){};cntD()}
+function cntD(){document.getElementById('dc').textContent='убрать: '+Object.values(D).filter(x=>x.k==='drop').length}
+const SEC=[['Ровер',['ровер']],['Техника',['техник']],['Город',['город']],['Порт и улица',['порт','улица']],['Квартира с девочкой',['дом','квартир']],['Шарик',['шарик']],['Другое',[]]];
+const items=F.map(it=>{const gl=it.g.toLowerCase();const sec=(SEC.find(([s,k])=>k.some(x=>gl.includes(x)))||['Другое'])[0];return{...it,sec}});
+const G=[];SEC.forEach(([s])=>{const l=items.filter(i=>i.sec===s&&i.who!=='себе');if(l.length)G.push({title:s,items:l})});
+const me=items.filter(i=>i.who==='себе');if(me.length)G.push({title:'Себе (не клиенту)',items:me});
+const all=[];const m=document.getElementById('m');let cur=-1;
+G.forEach(g=>{const h=document.createElement('h2');h.textContent=g.title+' ('+g.items.length+')';m.append(h);
+ const gr=document.createElement('div');gr.className='grid';m.append(gr);
+ g.items.forEach(it=>{const i=all.push(it)-1;const c=document.createElement('div');c.className='c';
+  c.innerHTML=`<div class="img"><img loading="lazy" src="${it.src}"></div><div class="meta"><b>${it.label}</b>${it.note?`<div class="note">${it.note}</div>`:''}</div>`;
+  const dv=document.createElement('div');dv.className='dec';dv.innerHTML='<button class="d">убрать</button>';
+  const ta=document.createElement('textarea');ta.placeholder='комментарий';ta.value=(D[it.id]||{}).c||'';
+  const paint=()=>{const x=D[it.id]||{};dv.querySelector('.d').classList.toggle('on',x.k==='drop');c.classList.toggle('drop',x.k==='drop')};
+  dv.querySelector('.d').onclick=()=>{const x=D[it.id]||{};x.k=x.k==='drop'?'':'drop';D[it.id]=x;saveD();paint()};
+  ta.oninput=()=>{const x=D[it.id]||{};x.c=ta.value;D[it.id]=x;saveD()};
+  c.querySelector('.meta').append(dv,ta);paint();
+  c.querySelector('.img').onclick=()=>show(i);gr.append(c)})});
+document.getElementById('cnt').textContent=all.length+' кадров';cntD();
+const NL=String.fromCharCode(10);
+document.getElementById('cp').onclick=async()=>{const t=all.filter(it=>D[it.id]&&(D[it.id].k||D[it.id].c)).map(it=>{const x=D[it.id];return [it.sec,it.label,it.id,x.k==='drop'?'убрать':'оставить',(x.c||'').split(NL).join(' ')].join(' | ')}).join(NL)||'замечаний нет - всё оставить';
+ try{await navigator.clipboard.writeText(t);alert('Скопировано. Вставьте в чат.')}catch(e){prompt('Скопируйте вручную:',t)}};
+const lb=document.getElementById('lb');
+function show(i){cur=i;lb.classList.add('on');document.getElementById('li').src=all[i].src;document.getElementById('ll').textContent=all[i].sec+' - '+all[i].label+(all[i].note?' - '+all[i].note:'')}
+lb.onclick=e=>{if(e.target.id!=='li'){lb.classList.remove('on');cur=-1}};
+document.addEventListener('keydown',e=>{if(cur<0)return;if(e.key==='ArrowRight')show((cur+1)%all.length);else if(e.key==='ArrowLeft')show((cur-1+all.length)%all.length);else if(e.key==='Escape'){lb.classList.remove('on');cur=-1}});
+</script></body></html>

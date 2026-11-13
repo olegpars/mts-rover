@@ -1,0 +1,35 @@
+# Финал Олега 12.11 ночь: квартира - только «оставить» из решений picked.html + 2 правки Seedream; прочие разделы - как отобраны (решения «-», вопросов нет)
+top-lid/r1-krea3-v1.png
+top-lid/r2-seedream-v1.png
+top-lid/r3-seedream-v2.png
+rovers2/e-r3-grok-v1.png
+rovers2/e-r3-nbpro-v1.png
+rovers2/n1-soft-gpt.png
+rovers2/n2-modern-gpt.png
+rovers2/n4-cube-gpt.png
+seedream/t1-transport-lineup-v1.png
+tech2/x5-cargo-far-gpt.png
+tech2/y2-minibus-mid-grok.png
+tech2/y3-lounge-car-far-grok-clean.png
+tech2/y4-robotaxi-van-crop.png
+tech2/x2-pod-and-hatch-mid-gpt-clean.png
+nbpro/c1-city-tech-v1.jpg
+seedream/c1-city-tech-v1.png
+seedream/s2-port-people-v1.png
+ball/b2-tray-conveyor-gpt-v1.png
+apartment3/f2-hologram-panel-gpt-noholo.png
+apartment3/f2-main-apartment-cabinet-seedream.png
+apartment3/f2-hologram-panel-seedream-edit.png
+apartment3/f2-hologram-panel-nb.png
+apartment3/f1-window-route-kitchen-gpt.png
+apartment3/f3-family-board-living-gpt.png
+apartment3/f3-family-board-kitchen-grok.png
+apartment3/f4-smart-glass-kids-seedream.png
+apartment3/f5-helper-kitchen-seedream.png
+apartment3/f5-home-helper-gpt.png
+apartment3/f5-robot-arm-seedream.png
+apartment2/q06-entrance-gpt.png
+seedream/h1-home-panel-v1.png
+seedream/h2-home-box-v1.png
+nbpro/r3-rover-technical-v1.jpg | себе
+grok/r3-rover-technical-v1.png | себе

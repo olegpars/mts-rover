@@ -1,0 +1,27 @@
+# Отбор Олега 12.11 ночь (после квартир будущего) - полный актуальный список со страницы localhost, заменяет d (в _old/)
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f1-window-route-kitchen-gpt | apartment3/f1-window-route-kitchen-gpt.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f2-hologram-panel-gpt | apartment3/f2-hologram-panel-gpt.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f2-hologram-panel-nb | apartment3/f2-hologram-panel-nb.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f2-hologram-panel-seedream | apartment3/f2-hologram-panel-seedream.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f3-family-board-kitchen-grok | apartment3/f3-family-board-kitchen-grok.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f3-family-board-kitchen-krea3-v1 | apartment3/f3-family-board-kitchen-krea3-v1.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f3-family-board-living-gpt | apartment3/f3-family-board-living-gpt.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f4-smart-glass-kids-seedream | apartment3/f4-smart-glass-kids-seedream.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f5-helper-kitchen-seedream | apartment3/f5-helper-kitchen-seedream.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f5-home-helper-gpt | apartment3/f5-home-helper-gpt.png | клиенту
+НОВОЕ 12.11 ночь: квартира - больше будущего (экраны, голограмма, роборука) | f5-robot-arm-seedream | apartment3/f5-robot-arm-seedream.png | клиенту
+НОВОЕ 12.11 ночь: квартира - 20 разных | q02-japandi-gpt | apartment2/q02-japandi-gpt.png | клиенту
+НОВОЕ 12.11 ночь: квартира - 20 разных | q04-family-kitchen-gpt-evening | apartment2/q04-family-kitchen-gpt-evening.png | клиенту
+НОВОЕ 12.11 ночь: квартира - 20 разных | q04-family-kitchen-gpt | apartment2/q04-family-kitchen-gpt.png | клиенту
+НОВОЕ 12.11 ночь: квартира - 20 разных | q06-entrance-gpt | apartment2/q06-entrance-gpt.png | клиенту
+НОВОЕ 12.11: роверы без датчика, крышка сверху | e-r3-grok-v1 | rovers2/e-r3-grok-v1.png | клиенту
+НОВОЕ 12.11: роверы без датчика, крышка сверху | e-r3-nbpro-v1 | rovers2/e-r3-nbpro-v1.png | клиенту
+НОВОЕ 12.11: роверы без датчика, крышка сверху | n1-soft-gpt | rovers2/n1-soft-gpt.png | клиенту
+НОВОЕ 12.11: роверы без датчика, крышка сверху | n2-modern-gpt | rovers2/n2-modern-gpt.png | клиенту
+НОВОЕ 12.11: роверы без датчика, крышка сверху | n4-cube-gpt | rovers2/n4-cube-gpt.png | клиенту
+НОВОЕ 12.11: техника - разные машины по одной-две | x5-cargo-far-gpt | tech2/x5-cargo-far-gpt.png | клиенту
+НОВОЕ 12.11: техника - разные машины по одной-две | y2-minibus-mid-grok | tech2/y2-minibus-mid-grok.png | клиенту
+НОВОЕ 12.11: шарик - откуда берётся | b2-tray-conveyor-gpt-v1 | ball/b2-tray-conveyor-gpt-v1.png | клиенту
+Порт и прохожие | Seedream v1 | seedream/s2-port-people-v1.png | клиенту
+Дом - панель | Seedream v1 | seedream/h1-home-panel-v1.png | клиенту
+Дом - бокс | Seedream v1 | seedream/h2-home-box-v1.png | клиенту
