@@ -1,0 +1,6 @@
+st7-1-logcenter-wide	logcenter2-01,rover2-01
+st7-2-ornament-box	logcenter2-05,rover2-01,ball-ref
+st7-3-loading-wings	logcenter2-05,rover2-01,ball-ref
+st7-4-exit-gate	s4-exit-gate,rover2-01,ball-ref
+st7-6-street-port	s6-street-port,rover2-01,ball-ref
+st7-7-home-girl	home-05,ball-ref
