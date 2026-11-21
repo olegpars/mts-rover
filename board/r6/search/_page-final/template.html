@@ -1,0 +1,307 @@
+<title>Финальный отбор МТС</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Unbounded:wght@600&display=swap">
+<style>
+/* Layout: sticky filter bar; edits = rows "было | NB | GPT"; home and entry = card grid; tap opens a full-screen swipe viewer. */
+:root{
+  --bg:#EDEFF2; --surface:#FFFFFF; --ink:#14181D; --muted:#5D6772; --line:#D3D8DE;
+  --work:#1C8A4B; --keep:#2660C6; --later:#A86E12; --sel:#14181D; --sel-ink:#FFFFFF;
+  --pass:#1C8A4B; --doubt:#A86E12; --fail:#C0362C;
+  --shade:rgba(10,12,15,.94);
+  --f-display:"Unbounded","Golos Text",system-ui,sans-serif;
+  --f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1114; --surface:#171B20; --ink:#E8EBEE; --muted:#97A1AC; --line:#2A3038;
+  --work:#3BB873; --keep:#5C8FEF; --later:#E0A443; --sel:#E8EBEE; --sel-ink:#0E1114;
+  --pass:#3BB873; --doubt:#E0A443; --fail:#F0675C; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1114; --surface:#171B20; --ink:#E8EBEE; --muted:#97A1AC; --line:#2A3038;
+  --work:#3BB873; --keep:#5C8FEF; --later:#E0A443; --sel:#E8EBEE; --sel-ink:#0E1114;
+  --pass:#3BB873; --doubt:#E0A443; --fail:#F0675C; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 var(--f-body);-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{padding-block:10px 8px;display:grid;gap:8px}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+h1{font:600 17px/1.2 var(--f-display);margin:0;letter-spacing:.01em}
+#sync{font-size:12px;color:var(--muted);text-align:right}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:-2px;padding:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 11px;font:500 13px/1 var(--f-body);display:inline-flex;gap:6px;align-items:center;cursor:pointer}
+.chip b{font-weight:600;font-variant-numeric:tabular-nums}
+.chip[aria-pressed="true"]{background:var(--sel);color:var(--sel-ink);border-color:var(--sel)}
+.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+.d-work{background:var(--work)}.d-keep{background:var(--keep)}.d-later{background:var(--later)}.d-none{background:transparent;border:1.5px solid var(--muted)}
+main .wrap{padding-block:14px 40px;display:grid;gap:32px}
+.sec{display:grid;gap:14px}
+.sec h2{font:600 16px/1.25 var(--f-display);margin:0;text-wrap:balance}
+.sec .why{margin:4px 0 0;color:var(--muted);font-size:13px;max-width:70ch}
+.refs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+.ref{flex:none;width:150px;display:grid;gap:4px;background:none;border:0;padding:0;text-align:left;cursor:zoom-in;color:inherit}
+.ref img{width:150px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;border:1px solid var(--line);display:block}
+.ref span{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.shot{display:grid;gap:8px}
+.shot-h{display:flex;gap:10px;align-items:baseline}
+.sid{font:500 12px/1 var(--f-mono);color:var(--muted);flex:none;padding:3px 6px;border:1px solid var(--line);border-radius:4px}
+.cap{font-size:14px;min-width:0}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:min(86%,420px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.card{scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden;display:grid;align-content:start;min-width:0}
+.card.src{background:transparent;border-style:dashed}
+.card[data-st="work"]{border-color:var(--work);box-shadow:0 0 0 1.5px var(--work)}
+.card[data-st="keep"]{border-color:var(--keep);box-shadow:0 0 0 1.5px var(--keep)}
+.card[data-st="later"]{border-color:var(--later);box-shadow:0 0 0 1.5px var(--later)}
+.ph{position:relative;display:block;border:0;padding:0;background:#000;cursor:zoom-in;width:100%}
+.ph img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+.tag{position:absolute;left:8px;bottom:8px;font:500 11px/1 var(--f-mono);background:rgba(0,0,0,.62);color:#fff;padding:4px 6px;border-radius:3px}
+.stamp{position:absolute;right:8px;top:8px;font:600 11px/1 var(--f-body);color:#fff;padding:5px 7px;border-radius:3px}
+.stamp.work{background:var(--work)}.stamp.keep{background:var(--keep)}.stamp.later{background:var(--later)}
+.meta{padding:8px 10px 0;display:grid;gap:3px;min-width:0}
+.meta .ln{display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+.meta .nm{font:600 14px/1.2 var(--f-body)}
+.meta .tx{font-size:13px;color:var(--muted)}
+.vd{font:600 11px/1 var(--f-body);letter-spacing:.04em;text-transform:uppercase;flex:none}
+.vd.PASS{color:var(--pass)}.vd.FAIL{color:var(--fail)}.vd.d{color:var(--doubt)}
+.why2{font-size:12.5px;line-height:1.35}
+.why2.FAIL{color:var(--fail)}.why2.d{color:var(--doubt)}
+.acts{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:6px;padding:8px}
+.st{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:6px;padding:9px 4px;font:500 13px/1 var(--f-body);cursor:pointer;min-width:0}
+.st[aria-pressed="true"].work{background:var(--work);border-color:var(--work);color:#fff}
+.st[aria-pressed="true"].keep{background:var(--keep);border-color:var(--keep);color:#fff}
+.st[aria-pressed="true"].later{background:var(--later);border-color:var(--later);color:#fff}
+.nb{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:6px;padding:0 10px;cursor:pointer;font-size:16px;line-height:1}
+.nb.has{color:var(--ink);border-color:var(--ink)}
+.note{display:none;padding:0 8px 8px}
+.card.open .note{display:block}
+textarea{width:100%;min-height:64px;resize:vertical;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:14px/1.4 var(--f-body);padding:8px}
+.secnote{display:grid;gap:6px;max-width:760px}
+.secnote label{font-size:13px;color:var(--muted)}
+.secnote textarea{background:var(--surface)}
+.empty{color:var(--muted);font-size:14px;padding:24px 0;text-align:center}
+.foot{display:grid;gap:8px;justify-items:start;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:6px;padding:10px 14px;font:500 14px/1 var(--f-body);cursor:pointer}
+#out{width:100%;min-height:120px;font:12px/1.4 var(--f-mono);border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);padding:8px}
+button:focus-visible,textarea:focus-visible{outline:2px solid var(--keep);outline-offset:2px}
+#lb{position:fixed;inset:0;z-index:20;background:var(--shade);display:grid;grid-template-rows:auto 1fr auto;color:#fff}
+#lb .bar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px))}
+#lbt{font:500 12px/1.3 var(--f-mono);min-width:0}
+#lbt small{display:block;font:13px/1.35 var(--f-body);color:#C9CFD6;margin-top:2px}
+.x{flex:none;background:rgba(255,255,255,.12);border:0;color:#fff;width:40px;height:40px;border-radius:50%;font-size:20px;cursor:pointer}
+#lbs{overflow:auto;display:grid;place-items:center;touch-action:pan-x pan-y pinch-zoom}
+#lbi{max-width:100%;max-height:100%;object-fit:contain;display:block}
+#lb .bot{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;padding:8px max(10px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))}
+#lb .acts{padding:0;grid-template-columns:repeat(3,1fr)}
+#lb .st{color:#fff;border-color:rgba(255,255,255,.3)}
+.nav{background:rgba(255,255,255,.12);border:0;color:#fff;width:44px;height:40px;border-radius:6px;font-size:18px;cursor:pointer}
+#lbn{grid-column:1/-1;font:12px var(--f-body);color:#C9CFD6;text-align:center}
+@media (min-width:860px){.strip{grid-auto-columns:minmax(0,1fr);overflow-x:visible}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+
+<header><div class="wrap">
+  <div class="top"><h1>Финальный отбор · город, въезд, квартира</h1><div id="sync">Подключаюсь…</div></div>
+  <div class="chips" id="fs" role="group" aria-label="Фильтр по отметке"></div>
+  <div class="chips" id="fsec" role="group" aria-label="Раздел"></div>
+</div></header>
+
+<main><div class="wrap" id="list"><div class="empty">Загружаю кадры…</div></div></main>
+
+<div id="lb" hidden>
+  <div class="bar"><div id="lbt"></div><button class="x" id="lbx" aria-label="Закрыть">✕</button></div>
+  <div id="lbs"><img id="lbi" alt=""></div>
+  <div class="bot">
+    <button class="nav" id="lbp" aria-label="Предыдущий">‹</button>
+    <div class="acts" id="lba"></div>
+    <button class="nav" id="lbf" aria-label="Следующий">›</button>
+    <div id="lbn"></div>
+  </div>
+</div>
+
+<script>
+const DATA = __DATA__;
+const ST = [["work","Кладём"],["keep","Под вопросом"],["later","Не кладём"]];
+const STN = Object.fromEntries(ST);
+const LS = "finalmarks";
+const marks = {};
+let db = null;
+let fStatus = "all", fSec = "all";
+const $ = s => document.querySelector(s);
+const ITEMS = {}; const SECOF = {};
+for(const s of DATA.sections) for(const g of s.groups) for(const it of g.items){ ITEMS[it.id]=it; SECOF[it.id]=s.key; }
+
+function loadLocal(){ try{ Object.assign(marks, JSON.parse(localStorage.getItem(LS)||"{}")); }catch(e){} }
+function saveLocal(){ try{ localStorage.setItem(LS, JSON.stringify(marks)); }catch(e){} }
+const writing = {}, queued = {};
+async function persist(k){
+  saveLocal();
+  if(!db) return;
+  if(writing[k]){ queued[k]=true; return; }
+  writing[k]=true;
+  try{
+    do{
+      queued[k]=false;
+      const m = marks[k]||{};
+      if(!m.status && !m.note) await db.collection("marks").doc(k).delete();
+      else await db.collection("marks").doc(k).set({status:m.status||"", note:m.note||"", at:Date.now()});
+    }while(queued[k]);
+    setSync("Сохранено");
+  }catch(e){ setSync("Не сохранилось: " + (e && e.code || "ошибка") + ". Отметки пока только на этом устройстве."); }
+  writing[k]=false;
+}
+function setSync(t){ $("#sync").textContent = t; }
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function counts(){
+  const c={all:0,none:0,work:0,keep:0,later:0};
+  for(const id in ITEMS){ if(fSec!=="all" && SECOF[id]!==fSec) continue; c.all++; c[(marks[id]||{}).status||"none"]++; }
+  return c;
+}
+function renderFilters(){
+  const c = counts();
+  const defs=[["all","Все",""],["none","Без отметки","d-none"],["work","Кладём","d-work"],["keep","Под вопросом","d-keep"],["later","Не кладём","d-later"]];
+  $("#fs").innerHTML = defs.map(([k,l,d])=>`<button class="chip" data-f="${k}" aria-pressed="${fStatus===k}">${d?`<i class="dot ${d}"></i>`:""}${l} <b>${c[k]}</b></button>`).join("");
+  const secs=[["all","Все разделы"],...DATA.sections.map(s=>[s.key,s.short])];
+  $("#fsec").innerHTML = secs.map(([k,l])=>`<button class="chip" data-s="${k}" aria-pressed="${fSec===k}">${l}</button>`).join("");
+}
+function visible(id){ return fStatus==="all" || fStatus===((marks[id]||{}).status||"none"); }
+function actsHTML(k){ const st=(marks[k]||{}).status; return ST.map(([s,l])=>`<button class="st ${s}" data-k="${k}" data-st="${s}" aria-pressed="${st===s}">${l}</button>`).join(""); }
+function vcls(v){ return v==="PASS"||v==="FAIL" ? v : "d"; }
+function cardHTML(it, showCap){
+  const k=it.id, mk=marks[k]||{}, [v,why]=it.v;
+  const whyLine = (v && v!=="PASS" && why) ? `<div class="why2 ${vcls(v)}">${v==="FAIL"?"брак: ":"спорно: "}${esc(why)}</div>` : "";
+  const noteLine = it.note ? `<div class="why2">${esc(it.note)}</div>` : "";
+  return `<article class="card${mk.note?" open":""}" data-k="${k}" data-st="${mk.status||""}">
+    <button class="ph" data-open="${k}" aria-label="Открыть ${esc(it.n)}"><img loading="lazy" decoding="async" src="img/${k}.jpg" alt="${esc(it.n)}, ${esc(it.m)}"><span class="tag">${esc(it.m)}</span>${mk.status?`<span class="stamp ${mk.status}">${STN[mk.status]}</span>`:""}</button>
+    <div class="meta"><div class="ln"><span class="nm">${esc(it.n)}</span>${v?`<span class="vd ${vcls(v)}">${esc(v)}</span>`:""}</div>${showCap&&it.cap?`<div class="tx">${esc(it.cap)}</div>`:""}${noteLine}${whyLine}</div>
+    <div class="acts">${actsHTML(k)}<button class="nb${mk.note?" has":""}" data-note="${k}" aria-label="Комментарий">✎</button></div>
+    <div class="note"><textarea id="n-${k}" data-k="${k}" placeholder="Комментарий к кадру ${esc(it.n)}">${esc(mk.note||"")}</textarea></div>
+  </article>`;
+}
+function srcHTML(n){ return `<article class="card src"><button class="ph" data-ref="${n}" aria-label="Открыть ${n} р10"><img loading="lazy" src="img/src-${n}.jpg" alt="${n}, р10"><span class="tag">было · р10</span></button><div class="meta"><div class="ln"><span class="nm">${n}</span></div><div class="tx">исходник для сравнения</div></div></article>`; }
+function secNoteHTML(s){ const k="sec__"+s.key, v=(marks[k]||{}).note||""; return `<div class="secnote"><label for="n-${k}">Общий комментарий: ${esc(s.short.toLowerCase())}</label><textarea id="n-${k}" data-k="${k}" placeholder="Что делаем дальше по разделу">${esc(v)}</textarea></div>`; }
+let order=[];
+function render(){
+  renderFilters();
+  order=[];
+  let html="";
+  for(const s of DATA.sections){
+    if(fSec!=="all" && s.key!==fSec) continue;
+    let body="";
+    for(const g of s.groups){
+      const its = g.items.filter(it=>visible(it.id));
+      if(!its.length) continue;
+      its.forEach(it=>order.push(it));
+      body += `<div class="shot"><div class="shot-h"><span class="cap">${esc(g.t)}</span></div><div class="grid">${its.map(it=>cardHTML(it,true)).join("")}</div></div>`;
+    }
+    if(!body) continue;
+    html += `<section class="sec"><div><h2>${esc(s.title)}</h2><p class="why">${esc(s.why)}</p></div>${body}${secNoteHTML(s)}</section>`;
+  }
+  if(!html) html = `<div class="empty">Под этот фильтр кадров нет.</div>`;
+  html += `<div class="foot"><div>Отметки и комментарии видны мне (Claude) сразу. Если удобнее, скопируй сводку и пришли текстом.</div><button class="btn" id="copy">Скопировать сводку</button><textarea id="out" hidden readonly></textarea></div>`;
+  $("#list").innerHTML = html;
+}
+function refreshCard(k){
+  if(k.startsWith("sec__")){ const ta=document.getElementById("n-"+k); if(ta && document.activeElement!==ta) ta.value=(marks[k]||{}).note||""; return; }
+  const el = document.querySelector(`.card[data-k="${k}"]`); if(!el) return;
+  const mk = marks[k]||{};
+  el.dataset.st = mk.status||"";
+  el.querySelectorAll(".st").forEach(b=>b.setAttribute("aria-pressed", String(b.dataset.st===mk.status)));
+  const ph = el.querySelector(".ph"); const old = ph.querySelector(".stamp"); if(old) old.remove();
+  if(mk.status) ph.insertAdjacentHTML("beforeend", `<span class="stamp ${mk.status}">${STN[mk.status]}</span>`);
+  el.querySelector(".nb").classList.toggle("has", !!mk.note);
+  const ta = el.querySelector("textarea"); if(ta && document.activeElement!==ta) ta.value = mk.note||"";
+  if(mk.note) el.classList.add("open");
+}
+function setStatus(k, s){
+  const mk = marks[k] = Object.assign({}, marks[k]);
+  mk.status = mk.status===s ? "" : s;
+  refreshCard(k); renderFilters(); if(!$("#lb").hidden) lbActs();
+  persist(k);
+}
+const noteTimers={};
+function setNote(k, v){
+  marks[k] = Object.assign({}, marks[k], {note:v});
+  clearTimeout(noteTimers[k]);
+  noteTimers[k] = setTimeout(()=>{ refreshCard(k); persist(k); }, 700);
+}
+function summary(){
+  const lines=[];
+  for(const [s,l] of ST){
+    const ks = Object.keys(marks).filter(k=>ITEMS[k] && marks[k].status===s);
+    if(ks.length) lines.push(l+": "+ks.map(k=>ITEMS[k].n).join(", "));
+  }
+  const notes = Object.keys(marks).filter(k=>marks[k].note);
+  if(notes.length){ lines.push("Комментарии:"); notes.forEach(k=>{ const nm = ITEMS[k] ? ITEMS[k].n : "Общее, " + (DATA.sections.find(s=>"sec__"+s.key===k)||{short:k}).short; lines.push(`- ${nm}: ${marks[k].note}`); }); }
+  return lines.join("\n") || "Пока ничего не отмечено.";
+}
+let lbIdx=-1, lbRef=null;
+function lbShow(i){
+  lbIdx = (i+order.length)%order.length; lbRef=null;
+  const it = order[lbIdx];
+  $("#lbi").src = `img/${it.id}.jpg`; $("#lbi").alt = `${it.n}, ${it.m}`;
+  $("#lbt").innerHTML = `${esc(it.n)} · ${esc(it.m)}<small>${esc(it.cap)}</small>`;
+  $("#lbn").textContent = `${lbIdx+1} из ${order.length} · свайп влево-вправо`;
+  $("#lbs").scrollTo(0,0); lbActs();
+  $("#lb .bot").style.visibility="visible";
+}
+function lbActs(){ if(lbRef!==null || lbIdx<0) return; $("#lba").innerHTML = actsHTML(order[lbIdx].id); }
+function lbOpen(k){ const i = order.findIndex(o=>o.id===k); if(i<0) return; $("#lb").hidden=false; document.body.style.overflow="hidden"; lbShow(i); }
+function lbOpenRef(r){ lbRef=r; $("#lb").hidden=false; document.body.style.overflow="hidden"; $("#lbi").src=`img/src-${r}.jpg`; $("#lbt").innerHTML=`${r} · было в р10`; $("#lb .bot").style.visibility="hidden"; }
+function lbClose(){ $("#lb").hidden=true; document.body.style.overflow=""; const it=order[lbIdx]; if(it && lbRef===null){ const el=document.querySelector(`.card[data-k="${it.id}"]`); el && el.scrollIntoView({block:"center"}); } }
+let tx=null, ty=null;
+$("#lbs").addEventListener("touchstart",e=>{ if(e.touches.length!==1){tx=null;return;} tx=e.touches[0].clientX; ty=e.touches[0].clientY; },{passive:true});
+$("#lbs").addEventListener("touchend",e=>{
+  if(tx===null || lbRef!==null) return;
+  const zoomed = window.visualViewport && window.visualViewport.scale>1.05;
+  const dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty; tx=null;
+  if(zoomed || Math.abs(dx)<50 || Math.abs(dx)<Math.abs(dy)*1.3) return;
+  lbShow(lbIdx + (dx<0?1:-1));
+});
+document.addEventListener("keydown",e=>{ if($("#lb").hidden) return; if(e.key==="Escape") lbClose(); if(lbRef!==null) return; if(e.key==="ArrowRight") lbShow(lbIdx+1); if(e.key==="ArrowLeft") lbShow(lbIdx-1); });
+$("#lbx").onclick=lbClose; $("#lbp").onclick=()=>lbShow(lbIdx-1); $("#lbf").onclick=()=>lbShow(lbIdx+1);
+document.addEventListener("click", e=>{
+  const t = e.target.closest("button"); if(!t) return;
+  if(t.dataset.f){ fStatus=t.dataset.f; render(); window.scrollTo(0,0); return; }
+  if(t.dataset.s){ fSec=t.dataset.s; render(); window.scrollTo(0,0); return; }
+  if(t.dataset.st && t.dataset.k){ setStatus(t.dataset.k, t.dataset.st); return; }
+  if(t.dataset.open){ lbOpen(t.dataset.open); return; }
+  if(t.dataset.ref){ lbOpenRef(t.dataset.ref); return; }
+  if(t.dataset.note){ const c=t.closest(".card"); c.classList.toggle("open"); if(c.classList.contains("open")) c.querySelector("textarea").focus(); return; }
+  if(t.id==="copy"){
+    const txt=summary(), out=$("#out"); out.value=txt; out.hidden=false;
+    const done=()=>{ t.textContent="Скопировано"; setTimeout(()=>t.textContent="Скопировать сводку",1600); };
+    try{ navigator.clipboard.writeText(txt).then(done, ()=>{ out.select(); t.textContent="Выдели текст ниже и скопируй"; }); }catch(_){ out.select(); }
+  }
+});
+document.addEventListener("input", e=>{ if(e.target.matches("textarea[data-k]")) setNote(e.target.dataset.k, e.target.value); });
+
+loadLocal(); render(); setSync("Отметки пока только на этом устройстве");
+(async()=>{
+  try{ db = await (window.claude && window.claude.use ? window.claude.use("db") : null); }catch(e){ db=null; }
+  if(!db){ setSync("Отметки только на этом устройстве"); return; }
+  setSync("Подключаюсь к базе…");
+  const timer = setTimeout(()=>setSync("База пока не отвечает, отметки сохраняются на устройстве"), 10000);
+  let first=true;
+  db.collection("marks").onSnapshot(snap=>{
+    if(!snap.metadata.fromCache){ clearTimeout(timer); }
+    const seen = new Set();
+    for(const d of snap.docs){ const v=d.data()||{}; seen.add(d.id);
+      const cur=marks[d.id]||{}; const ta=document.getElementById("n-"+d.id);
+      marks[d.id]={status:v.status||"", note:(ta && document.activeElement===ta)? cur.note : (v.note||"")}; }
+    if(first){
+      const local={}; try{ Object.assign(local, JSON.parse(localStorage.getItem(LS)||"{}")); }catch(e){}
+      for(const k of Object.keys(local)) if(!seen.has(k) && (local[k].status||local[k].note)){ marks[k]=local[k]; persist(k); }
+      first=false; saveLocal(); render();
+    } else {
+      for(const k of Object.keys(marks)) if(!seen.has(k) && !writing[k]) delete marks[k];
+      saveLocal(); snap.docChanges().forEach(ch=>refreshCard(ch.doc.id)); renderFilters();
+      if(!$("#lb").hidden) lbActs();
+    }
+    if(!snap.metadata.fromCache) setSync("Отметки сохраняются");
+  }, err=>{ clearTimeout(timer); db=null; setSync("База недоступна, отметки только на этом устройстве"); });
+})();
+</script>
