@@ -1,0 +1,49 @@
+title: "The Red Flyer - one gift, five places"
+reference_handling: "[ROVER] is the appearance sheet for every rover: its front has the black visor band with two red light strips, its back has one narrow black slot and no red light. [HUB] for the logistics hub, [LOAD] for the gift being lowered, [FLY] for the moment the red ornament flies, [CITY] for the city, [ENTRY] for the rover entrance, [ROOM-CLOSED] for the apartment with the closed frosted panel, [ROOM-OPEN] for the same apartment with the panel open, [GIRL] for the girl. Every reference shows approximately how things look; never show a reference sheet, a grey background or several views of one character. Nobody is in the apartment references: the girl and the red ornament come into them only by the actions written here."
+style: "Photorealistic live-action New Year commercial in Moscow a few years ahead, on a bright winter day; grounded realism, photographed not rendered; calm, precise and warm."
+lighting_priority: "One winter day, soft natural daylight as in the references: even white light in the hub, a pale blue and pink winter sky over the city, soft overcast daylight at the entrance, calm grey-blue daylight from the big windows of the apartment with warm light inside the open niche. Nothing else emits light except the rover's thin red light strips, the thin warm lines along the rover lane, garland bulbs and the white letters on the panel; no halos, no bloom, no neon, no light trails."
+visual_feel: "16:9 horizontal master for a building-scale outdoor LED facade; the story must read without sound. Natural color, fine film grain, real lens behavior. A sequence of short cuts. No holograms, no interfaces, no logos, no text except the white words on the frosted panel."
+duration: "10 seconds, one clip"
+opening: "The clip opens directly inside the logistics hub: the very first frame is already the hub interior, there is no flight over the city before it."
+hub: "A vast, bright logistics hub of the near future, approximately like [HUB]: a clean warehouse hall as tidy as a laboratory, white steel, even bright light from the ceiling; tall storage racks where small shuttles carry gift crates; a long conveyor where slim white robotic arms place New Year gifts with exact, unhurried movements, each arm in its own rhythm; rovers stand still in one orderly lane beside the conveyor and only the nearest one rolls forward. Everything is exact, quiet and flawless. At the front of the conveyor stands a tray of cream compartments holding red, green and golden glass Christmas ornaments: the only hand-made, human thing in the hall."
+creature_rule: "One small living red ornament, approximately like the flying one in [FLY]: a deep red mirror-glass Christmas ball the size of a small apple with a gold cap and loop on top; it is the red ball nearest to the rover in the tray. From the cap grow two translucent golden wings, soft fans of fine golden rays, wider than the ball. It flies like a small bird: the wings beat fast, it swoops in soft arcs and hovers in place like a hummingbird. No eyes, no face, no light of its own. It is plainly alive, never a machine. It is the same ornament with the same two wings in every shot."
+story_logic: "The ride is the show: a gift is loaded, one red ornament wakes up and follows it through the city into the home, and the girl meets it. This must read from the image alone. The hero is the girl; the rover is the go-between."
+character_modeling:
+  rover:
+    base: "The knee-high delivery rover from [ROVER]: a rounded body of brushed champagne-gold metal; the rounded metal roof is also its lid and lifts on hinges at the back; black visor band across the front with thin red light strips at both ends; thin red light strokes on the wheel arches; chunky winter tires on metal disc wheels. No cartoon eyes, nothing tied or attached to its body."
+    cargo: "A large cream gift box tied with a golden ribbon and a golden bow, almost as wide as the rover, the same size in every shot of the hub."
+    movement: "Rolls forward with its visor band leading, at a calm walking pace in its lane; it never drives backwards."
+  child:
+    base: "A girl about six exactly like [GIRL]: long loose wavy light-brown hair, a cream diamond-knit sweater, beige knit trousers, cream socks. Her face comes only from the large portrait on the right of [GIRL]; the blank oval on the standing figure there only hides the face, she always has her full natural face from that portrait."
+  home:
+    base: "Her home exactly like [ROOM-CLOSED] and [ROOM-OPEN]: a bright spacious apartment with big windows onto the snowy city, soft sofas, a decorated fir tree, and a curved warm-grey wall with a tall rounded niche behind a frosted glass panel."
+cinematic_storyboard:
+  00.0_01.2_the_hub:
+    camera: "Opening wide inside the hub like [HUB], slow glide forward at shoulder height along the conveyor."
+    action: "Robotic arms place gifts, each in its own rhythm, shuttles move along the racks; all rovers stand still and only the nearest one rolls slowly toward us."
+    fov: "84 deg"
+  01.2_02.7_the_gift_is_loaded:
+    camera: "Cut: close shot of that rover beside the tray of ornaments, like [LOAD], then like [FLY]."
+    action: "The rover's metal roof is lifted; a robotic arm holds the large cream box from above by its golden bow, lowers it into the rover and lets go: the fingers open, the bow springs back into shape. In the tray right beside the rover the nearest red ball unfolds its translucent golden wings, lifts out of its compartment, leaving that compartment empty, and hovers above the rover, wings beating fast; the roof closes."
+    fov: "35 deg"
+  02.7_04.6_the_city:
+    camera: "Cut: wide shot of the embankment like [CITY], slow glide alongside the rover."
+    action: "The rover rolls toward us in its own dark lane between two thin warm lines, past the driving car and the walking couple; the red ornament flies just above it, wings beating fast."
+    fov: "84 deg"
+  04.6_05.9_the_entrance:
+    camera: "Cut: static view of the rover entrance in the curved pale facade like [ENTRY]."
+    action: "The rover, seen from behind, rolls away from us along its lane between the warm lines into the lit opening and up to the lifting platform; the red ornament darts in after it."
+    fov: "35 deg"
+  05.9_07.6_the_panel:
+    camera: "Cut: inside the apartment like [ROOM-CLOSED], steady, at child height."
+    action: "Behind the frosted panel with the white words the blurred gift rises smoothly from below on one wide cylinder. The girl runs up from the left and stops before the panel, hands pressed together, beaming. The red ornament is not in the room yet."
+    fov: "35 deg"
+  07.6_10.0_the_gift:
+    camera: "The same view continues without a cut, then a slow push-in on the girl."
+    action: "The box comes to rest and the white words go out; the two frosted panels part at the centre seam and slide straight sideways into the wall, one left, one right, and the niche is open like [ROOM-OPEN]: the cream box with the golden bow stands sharp on the metal cylinder. The red ornament flies out from behind the gift and hovers before the girl at arm's length, wings beating fast. The girl laughs and reaches out with both hands toward the gift. The last second holds on her smile and the red ornament."
+    fov: "35 deg"
+physics_lock: "Real mass, gravity and friction: tires grip the pavement, the rover's body leans and settles, the gift box has weight, the lid turns on its rear hinges, glass panels slide sideways on real tracks and never swing, lift or dissolve. Nothing floats, teleports, morphs or multiplies. Rovers never drive faster than the people around them. The red ornament is the only thing that leaves the ground, and it flies only by beating its wings: it dips between wing beats, it never drifts."
+production_notes:
+  audio_design: "Natural sound only: soft servo whir, tires on the pavement, distant traffic, glass sliding, a quick soft flutter of small wings, a child's laugh. No music, no voices, no words."
+  critical_constraint: "Exactly one flying red ornament in the whole clip. The words on the panel stay exactly as in [ROOM-CLOSED]. The gift in the hub is large and never shrinks."
+  avoid: "drones, quadcopters, any flying machine, flying cars, rovers moving in a column, army of robots, rover driving backwards, red light on the rover's back, white plastic rover, cartoon eyes on the rover, bow or ribbon on a rover, gift box riding on top of the rover, side clamps on the gift box, small gift box, sunset, night, dark sky, neon, holograms, floating UI, cyberpunk, misspelled or extra text, logos, readable license plates, Kremlin, identical repeated buildings, reference sheet, grey studio background, jitter, temporal flicker, frozen or repeated frames, distorted limbs, extra fingers, identity drift, several flying ornaments, propellers, mechanical wings, feathered wings, bat wings, creature with eyes or face, magic sparkles explosion, creature touching the girl's face or hair, shaky camera, bullet-time"
