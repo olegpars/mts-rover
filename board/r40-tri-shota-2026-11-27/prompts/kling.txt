@@ -1,0 +1,25 @@
+A 12-second mini-edit of exactly three shots joined by two hard cuts. Inside each shot the camera never stops and there are no cuts.
+
+REFERENCES:
+@Image1: the logistics hub, wide - place, light and layout of shot 1 at its start. Do not take any flying ornament.
+@Image2: the same hub, close on the open rover being loaded - end framing of shot 1.
+@Image3: the city embankment with the rover lane - place, people and light of shot 2 at its start.
+@Image4: the white curved facade with the lit rover opening - end of shot 2.
+@Image5: the apartment with the frosted delivery glass, closed, white words on it - start of shot 3.
+@Image6: the same apartment, niche open, gift on its golden pedestal - middle of shot 3.
+@Image7: the girl opening the gift at the niche - end of shot 3.
+@Image8: the delivery rover - its design only: front with a black visor band and two red light strips, back with one narrow black slot. Do not take the grey background.
+@Image9: the girl - face from the large portrait, clothes and hair from the standing figures. Do not take the sheet layout or the grey background.
+
+SCENE:
+Photorealistic live-action New Year commercial shot on a cinema camera, 35mm lens, bright winter day, soft natural daylight, matte real-world materials with micro-texture, brushed metal, muted true-to-life colour, fine film grain. Exactly one rover is loaded and travels; the other rovers stand still. Exactly one girl, about six years old, in soft socks, moving lightly. The Christmas ornaments lie still in their tray the whole time.
+
+Shot 1 (0-4s): continuous crane move from the wide view of @Image1 forward along the conveyor and down past the ornament tray in the foreground to the close view of @Image2. Robotic arms place gifts each in its own rhythm; the nearest arm lowers the gift by its golden bow into the open rover and lets go; the roof closes; the rover starts to roll forward, wheels turning.
+Shot 2 (4-7.5s): hard cut. Low tracking camera beside the rover along the embankment of @Image3, slowly overtaking it, then swinging behind it as it reaches the facade of @Image4. The rover rolls front first along its lane past the car and the walking couple, turns to the facade and rolls away from us into the lit opening onto the lifting platform.
+Shot 3 (7.5-12s): hard cut. Child-height camera in the apartment of @Image5, slow continuous arc and push-in. Behind the frosted glass the gift rises from below on its cylinder; the girl runs up from the left and stops; the words go out, the glass parts at a centred seam and both panels slide into the wall as in @Image6; she takes the gift, pulls the golden ribbon and lifts the lid as in @Image7; warm light from the box falls on her face. From 10.5s she holds the open box with a calm happy smile, and this holds still until the last frame.
+
+KEEP:
+Three shots only, the camera always moving within each. The rover always front first, wheels turning. The hub, the embankment, the facade and the apartment stay as in their images. Only the camera, the rover, the gift, the glass panels and the girl move.
+
+AUDIO:
+Soft servos, tires, distant traffic, glass sliding, ribbon and paper, a child's quiet laugh. SFX only, no music, no score, no song, no soundtrack. No subtitles.

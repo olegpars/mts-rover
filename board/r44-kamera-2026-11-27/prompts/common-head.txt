@@ -1,0 +1,24 @@
+title: "The Gift Run"
+pattern: "relay-to-reveal"
+invariants:
+  - "Photorealistic live-action winter New Year commercial, crisp clean daylight, real materials, fine natural film grain."
+  - "The camera is alive in every shot: each shot has one continuous camera move with a named start and end framing; no shot is a still frame."
+  - "Exactly one rover drives; it always moves front first with its wheels rolling. All other rovers stay parked."
+  - "The Christmas ornaments lie still in their tray compartments the whole time; nothing flies in this clip."
+reference_handling: "Every reference image is bound to one role. [ROVER] defines the delivery rover's body, colour, wheels and lid: the front carries a black visor band with two red light strips, the back carries one narrow black slot; use only the rover, not the grey sheet background. [GIRL] defines the girl: face from the large portrait on the right, hair and knitted cream sweater and trousers from the two standing figures; use only the girl, never the grey sheet background and never the sheet layout. [HUB], [LOAD], [CITY], [ENTRY], [ROOM-CLOSED], [ROOM-OPEN] are the places of the story in this order: each one gives the exact place, its architecture, the camera side, the light and the people of its shot. They are waypoints, not still frames: the camera moves through each place and reaches the composition of its image only for a moment inside the move, then keeps moving. Never freeze on a reference composition."
+style: "Photorealistic live-action winter New Year commercial, crisp clean daylight, real materials, matte surfaces with micro-texture, brushed metal, true-to-life colour, fine natural film grain, natural motion blur; never glossy, never a plastic CGI look."
+visual_feel: "Calm, precise, warm. Champagne-gold rover, cream and gold gift. The edit flows like one journey: every cut is motivated and the motion carries over the cut."
+duration: "12 seconds, 16:9, one clip of six shots joined by hard cuts."
+timing: "0.0-1.5 s is a wide moving opening under a title, nothing important happens yet. The story then moves briskly. By 9.8 s the girl has lifted the lid; from 9.8 to 12.0 s the last shot settles into a calm, gentle hold under closing graphics."
+
+character_modeling:
+  rover:
+    reference: "corresponds to [ROVER]"
+    physical_description: "Compact four-wheeled delivery rover, knee-high to an adult, brushed champagne-gold shell, rounded hinged lid, chunky black treaded tyres on gold hubs."
+    movement_in_this_scene: "Rolls at a calm walking pace, always front first. The tyres visibly rotate the whole time it moves, the tread pattern turning in step with the ground passing under it."
+  girl:
+    reference: "corresponds to [GIRL]"
+    physical_description: "About seven years old, long wavy light-brown hair, grey-blue eyes, cream cable-knit turtleneck sweater, cream knitted trousers, cream socks."
+    acting_task: "She has waited all morning for this delivery. Goal: open it the moment it arrives. Obstacle: the frosted glass is still shut. Tactic: she hurries to the glass on soft sock steps and rises onto her toes, eyes on the blurred shape behind it; when the panels open she takes the gift in both hands, pulls the ribbon and lifts the lid. Her face stays soft and relaxed: an open, easy smile, cheeks lifted, brows relaxed, natural blinks, never a frozen stare or a grimace."
+  gift:
+    physical_description: "A cream paper box tied with a satin gold ribbon and a gold bow on top, exactly as in [LOAD] and [ROOM-OPEN]. It is the same gift from the hub to the girl's hands."

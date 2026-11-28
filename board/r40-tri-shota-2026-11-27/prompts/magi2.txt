@@ -1,0 +1,24 @@
+SCENE
+A New Year delivery in Moscow, 2035, told in three shots. A small delivery rover is loaded with a gift in a logistics hub, drives along a winter embankment into a building, and a six-year-old girl receives and opens the gift at home. Photorealistic live-action commercial, warm and calm. No other characters act.
+
+REFERENCES
+@Image 1: the logistics hub, wide; start of shot 1. The ornaments in the tray lie still the whole time; none of them flies.
+@Image 2: the same hub, close on the open rover being loaded; end of shot 1.
+@Image 3: the city embankment with the rover lane, the car and the walking couple; start of shot 2.
+@Image 4: the white curved facade with the lit rover opening; end of shot 2.
+@Image 5: the apartment with the closed frosted delivery glass and white words on it; start of shot 3.
+@Image 6: the same apartment, niche open, gift on its golden pedestal; middle of shot 3.
+@Image 7: the girl opening the gift at the niche; end of shot 3.
+@Image 8: the rover design only: champagne metal body, front with a black visor band and two red light strips, back with one narrow black slot. It matches @Image 8 in every shot.
+@Image 9: the girl: face from the large portrait, clothes and hair from the standing figures; she wears soft socks. Never show the sheet itself.
+
+SHOTS (hard cuts at 4.0s and 7.5s; inside each shot one continuous camera move, no cuts)
+0.0s to 4.0s: crane move from the wide view of @Image 1 forward along the conveyor and down past the ornament tray to the close view of @Image 2. The nearest robotic arm lowers the gift by its golden bow into the open rover and lets go; the roof closes; the rover starts to roll forward. Other arms work each in its own rhythm; the other rovers stand still.
+4.0s to 7.5s: low tracking shot beside the rover along the embankment of @Image 3, slowly overtaking it, then swinging behind it. The rover rolls front first, wheels turning, past the couple, turns to the facade of @Image 4 and rolls away from us into the lit opening.
+7.5s to 12.0s: child-height slow arc and push-in in the apartment of @Image 5. The gift rises behind the frosted glass; the girl runs up from the left and stops; the words go out and the glass parts at a centred seam into the wall as in @Image 6; she takes the gift, pulls the ribbon and lifts the lid as in @Image 7; warm light from the box falls on her face. From 10.5s she holds the open box with a calm happy smile until the last frame.
+
+LIGHT AND SOUND
+Bright winter daylight, soft and natural; the apartment lit by the same day. Soft servos, tires on stone, glass sliding, ribbon and paper. No music, no voices.
+
+LOOK
+Shot on a cinema camera, 35mm, matte real-world materials with micro-texture, brushed metal, muted true-to-life colour, fine film grain. No glossy CGI sheen, no plastic look, no readable text except the words on the glass, no logos.

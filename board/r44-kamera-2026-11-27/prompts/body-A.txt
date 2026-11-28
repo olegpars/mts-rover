@@ -1,0 +1,50 @@
+camera_concept: "One journey, one direction: the camera always travels with the gift. Every shot starts already in motion and ends still in motion, and each cut is a cut on action: the next shot picks up the same motion of the rover or the girl. Neighbouring shots always differ in shot size or in camera angle by at least 30 degrees."
+
+first_frame:
+  occupancy: "At 0.0 s the [HUB] composition is already full and the camera is already gliding: the ornament tray in the left foreground, the conveyor with robotic arms and gifts in the middle, the line of parked rovers on the right."
+  rover: "The nearest rover waits in the lower right third of frame with its lid open, front facing the camera."
+
+cinematic_storyboard:
+  00.0_01.5_the_hub:
+    camera: "Slow forward glide with a gentle descent. Start: high and wide, the whole hall to the frame edges as in [HUB]. End: 1.5 m above the floor, closer to the conveyor, the open rover larger in the lower right. The glide keeps moving at the cut."
+    optics: "84° wide, straight shelving lines stay straight, deep parallax between the tray, the conveyor and the far window wall."
+    action: "Robotic arms place gifts on the conveyor, each arm in its own rhythm. Every rover stays parked. Nothing important happens yet: the title sits over this shot."
+    lighting: "Cool even daylight from the glass roof and the bright window wall at the far end of the hall, soft reflections on the polished floor."
+  01.5_03.6_the_loading:
+    camera: "Cut on the forward motion to a closer, lower angle. Sideways dolly to the right at the rover's lid height. Start: the ornament tray passing close and soft in the left foreground. End: the [LOAD] composition, the open rover and the gripper with the gift. When the rover starts to roll, the dolly keeps pace with it to the right, and the cut comes while both are moving."
+    optics: "47° normal, camera 3 m from the rover, the tray sharp only as it passes."
+    action: "The robotic gripper holds the gift by its gold bow and lowers it into the open rover; the fingers open and lift away. The lid swings down and closes over the gift. The rover's red light strips brighten softly and it rolls forward out of its bay, tyres turning. The ornaments lie still in the tray."
+    physics: "The gift settles with a small bounce of real weight; the lid closes on its hinge with a soft damped stop; the rover accelerates gently from rest."
+  03.6_05.6_the_embankment:
+    camera: "Cut on the rover's motion to a frontal angle. Low leading track: the camera travels backward along the lane ahead of the rover, slightly slower than it. Start: the rover small in the lane with the couple and the car around it, as in [CITY]. End: the rover larger, its visor and red strips filling the lower third of frame."
+    optics: "47° normal, camera at 0.8 m, the river and skyline soft behind."
+    action: "The rover drives toward the camera along the dark lane between the two thin warm light lines, front first, tyres turning, passing the parked gold car on its left and the walking couple on its right. Every passer-by keeps walking through the whole shot."
+    physics: "Tyres grip the asphalt; the shell rocks a few millimetres over the joints of the lane; walkers show heel strike and arm swing; their breath is faintly visible."
+    lighting: "Low winter sun from the right behind the skyline, pale pink-blue sky, long soft shadows toward the camera."
+  05.6_07.0_the_entry:
+    camera: "Cut to the reverse angle, behind the rover. Follow shot at rover height, 2 m behind it, moving with it. Start: the rover's narrow black back slot centred, the cream facade and the lit arched opening ahead, as in [ENTRY]. End: the camera reaches the threshold and the warm light of the opening fills the frame."
+    optics: "35°, the facade wall slides past on the right with parallax."
+    action: "The rover rolls front first along the lit path into the arched opening and onto the lifting platform inside, tyres pressing faint tracks into the light snow."
+    lighting: "Flat winter daylight on the cream facade; warm light from inside the opening along its rounded edge."
+  07.0_08.4_the_glass:
+    camera: "Cut to the living room. Sideways track to the right at child eye height, moving with the running girl. Start: the fir tree and the snowy window on the left. End: the [ROOM-CLOSED] composition, the frosted glass niche in the right half of frame and the girl stopping in front of it."
+    optics: "35° wide-normal, camera 4 m from the niche."
+    action: "The girl runs in from the left on soft sock steps and stops 50 cm in front of the glass, rising onto her toes. Behind the frosted glass a blurred cream-and-gold shape rises smoothly from below on one wide polished cylinder and stops at her chest height. The white words fade out and a vertical seam appears down the exact centre of the glass."
+    physics: "Her socks grip the floor; she slows over two short steps, her hair swinging forward and settling."
+    lighting: "Soft cool daylight from the snowy windows on the left, warm glow of the tree lights and of the glass panel."
+  08.4_12.0_the_reveal:
+    camera: "Cut one step closer, a medium shot of the girl at the niche as in [ROOM-OPEN]. This is the one slow push-in of the clip. Start: the girl from the knees up with the niche beside her. End at 9.8 s: a medium close-up of her face and hands with the open box. From 9.8 s the push-in slows down and settles into a calm, almost still hold until the last frame."
+    optics: "47° normal, child eye height, shallow depth of field, the tree soft behind."
+    action: "The two equal halves of the glass slide apart from the centre seam into the walls, revealing the lit niche and the gift on the cylinder. The girl takes the gift in both hands, pulls the gold ribbon, which falls loose, and lifts the lid by 9.8 s; soft warm light from inside the box falls on her face. From 9.8 s to the end she holds the open box and looks inside with a calm, happy smile; nothing else happens."
+    physics: "The panels glide on hidden tracks with a soft stop; the gift has weight in her hands; the ribbon falls with gravity."
+    lighting: "Warm light from the niche and from the open box on her face and hands; cool window daylight on the left."
+
+audio:
+  sfx: "<soft servo whirr> <lid closing> <tyres rolling on stone> <distant city traffic> <soft sock steps on the floor> <glass panels sliding> <paper and ribbon> <a child's short happy gasp>"
+  dialogue_rules: "No music and no spoken words; audio is limited to the listed sound effects."
+
+production_notes:
+  stage_end_states: "Shot 2 ends with the lid closed and the rover rolling. Shot 4 ends in the warm light of the opening. Shot 5 ends with the gift risen and the seam appearing. Shot 6 has the lid lifted by 9.8 s and then a calm hold."
+  critical_constraint: "Every shot has one continuous camera move with its start and end framing; the reference compositions are moments inside the moves. Exactly one rover drives; it always moves front first with its wheels rolling. The gift is always the same cream box with the gold bow. The ornaments never leave the tray."
+  avoid: "static camera, still frames, slideshow, zoom-only shots, frozen reference compositions, flying objects, wings, flying ornaments, drones, rovers in a column, rover driving backwards, wheels not turning, people vanishing, glossy CGI look, plastic sheen, logos, readable text other than the words on the glass, grimace, distorted hands"
+  style_preservation: "Photorealistic live-action winter New Year commercial, crisp clean daylight, real materials, fine natural film grain."
