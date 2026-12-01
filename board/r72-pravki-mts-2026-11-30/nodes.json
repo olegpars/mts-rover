@@ -1,0 +1,439 @@
+{
+ "res": {
+  "gorod": "2dfd0e0a-8e6b-4cc6-b19d-d2968b24de1b",
+  "vezd": "a6db3d13-5250-4501-bf24-f3b191952674",
+  "first": "eb7e56da-cc26-4be5-8df7-285853ce3242",
+  "city-still": "9b51862c-9b74-4314-a2e6-997f55774f15",
+  "vezd-still": "528ff6a0-25c1-4f1e-b74d-0996cbfc0dc3",
+  "r69": "79c66967-0cef-4e72-ad5d-e4f1e3dc7925",
+  "gorod-S": "547acce3-cae0-4f6a-82fa-2a6145c70ba6",
+  "vezd2-still": "e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35",
+  "solomka-last": "3adf6791-ed5e-482e-a11a-6f5ce4d46bdc",
+  "tail-extend-1.6": "2a9a923b-920b-4e71-ad64-6b40f69496d6",
+  "vezd-S2": "3c486f9a-d71d-422f-a4df-a3ce6213b2d1",
+  "tail-extend-3": "771b9335-9c4f-4f6f-88c6-209c23995b3d",
+  "tail-extend-3b": "a8d613d8-ee4c-4a48-b2ae-2c513ade39b7",
+  "hvost-last": "aecb84b7-aaf7-4f82-927e-ffd6245446fe",
+  "cityhq-sd": "d8c81db4-13ae-480f-99ae-13b2a8b92cc0",
+  "vezdhq-sd": "2b21a820-513c-4fdb-b120-7d8ed0bb9d03",
+  "gorod-HQ-1080": "025b1016-9d11-489a-aa7b-9625f9b0c22b",
+  "kvartira-full": "e0bb246e-cc97-4973-9f21-4ab055bd8bb6",
+  "solomka": "9474cd3a-b763-4285-ae55-996b089a1fb8"
+ },
+ "nodes": {
+  "gorod": {
+   "node": "node_jmwbdv04yd",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "2dfd0e0a-8e6b-4cc6-b19d-d2968b24de1b"
+   ],
+   "prompt_same": true,
+   "prompt_len": 1419,
+   "quote": 336
+  },
+  "vezd": {
+   "node": "node_kr6dnk2vxr",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "a6db3d13-5250-4501-bf24-f3b191952674"
+   ],
+   "prompt_same": true,
+   "prompt_len": 1074,
+   "quote": 336
+  },
+  "final-A": {
+   "node": "node_ny00a2hqyb",
+   "mode": "first_last_frame",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 5,
+   "refs": [
+    "eb7e56da-cc26-4be5-8df7-285853ce3242"
+   ],
+   "prompt_same": true,
+   "prompt_len": 1285,
+   "quote": 255
+  },
+  "final-B": {
+   "node": "node_zqt118w93w",
+   "mode": "first_last_frame",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 5,
+   "refs": [
+    "eb7e56da-cc26-4be5-8df7-285853ce3242"
+   ],
+   "prompt_same": true,
+   "prompt_len": 1303,
+   "quote": 255
+  },
+  "gorod-2": {
+   "node": "node_cgdz0eh74s",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "2dfd0e0a-8e6b-4cc6-b19d-d2968b24de1b"
+   ],
+   "prompt_same": true,
+   "prompt_len": 1593,
+   "quote": 336
+  },
+  "final-C": {
+   "node": "node_j1sdm75v7n",
+   "mode": "first_last_frame",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 6,
+   "refs": [
+    "eb7e56da-cc26-4be5-8df7-285853ce3242"
+   ],
+   "prompt_same": true,
+   "prompt_len": 1406,
+   "quote": 306
+  },
+  "gorod-S": {
+   "node": "node_38e0ygk52w",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "9b51862c-9b74-4314-a2e6-997f55774f15",
+    "baf649d3-b627-4b10-9527-9f977953c54b"
+   ],
+   "ptext": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} is the first frame of this shot and fixes the place and the high camera position: the winter embankment of a city of the future at a clear afternoon seen from about six metres above the pavement - the river with the granite parapet, the light stone pavement with the walking couple, the far sidewalk on the left side of the road along the glass buildings with many real pedestrians in winter coats walking there, the dark rover lane with two thin warm lines between the pavement and the row of low snowy hedges, the road with the champagne car on the other side of the hedges, the flowing white buildings and the sculpted glass towers in the haze, a light dusting of fresh snow on the hedges, lawns, tree branches and along the parapet; the road, the pavement and the rover lane are clean and dry; no falling snow; and the small rover already in its lane beyond the couple, facing the camera. The size of the rover in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} is its true size: a small knee-high rover, its roof at the knee of an adult, much smaller than the car; it keeps exactly this size relative to the people for the whole shot and never grows. Keep this place, this high point of view, this light snow and this light. {{res:baf649d3-b627-4b10-9527-9f977953c54b}} is the delivery rover only: the exact model - a knee-high rounded capsule in champagne brushed metal on four dark tyres. Its FRONT is its face: the side with the black visor band and the two slim red light strips. Its BACK is the plain side with only a short black slot and no lights. The rover always drives face first: the black visor band with the red lights always leads, pointing where it is going; the plain back with the short slot always trails. Never copy the composition or background of {{res:baf649d3-b627-4b10-9527-9f977953c54b}}. Camera: a high point of view about six metres above the pavement, as from a crane, looking gently down along the embankment, medium-wide, the whole width of the street in frame: the pavement with people, the rover lane, the hedges, the road, the parapet and the river. One slow, smooth crane move: the camera holds its height and slowly rises higher while tilting down a little, so the whole embankment stays in frame and the approaching rover remains small; the camera never descends and never moves toward the rover. Action: in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} the rover faces the camera with its black visor and red lights, so it drives TOWARD the camera, face first: from the start it rolls forward along its own lane between the two warm lines, out of the depth of the embankment toward us, at a calm brisk pace, wheels turning forward, never stopping, never reversing, the visor with the red lights toward the camera the whole time. The lane is separated from the road by the continuous row of hedges: the rover stays inside its lane all the time, never touches or crosses the hedges, never goes onto the road and never onto the pavement. It passes the walking couple at a safe distance; the couple walks naturally; the pedestrians on the far left sidewalk keep walking along the buildings, nobody walks on the road; a quiet rounded electric car glides by on the road beyond the hedges. Exactly one rover. The rover stays small in the frame, seen from above together with the street and the people. Style: grounded realism, photographed on a cinema camera, matte real materials, natural light, fine film grain, natural motion blur. Must not: no close-up of the rover, no rover bigger than in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}}, no people on the road, no rover driving backwards, no rover driving away from the camera, no plain back of the rover facing the camera, no rover crossing the hedges, no rover on the road or on the pavement, no rover leaving its lane, no rover stopping or turning around, no low camera, no ground-level or rover-height camera, no second rover, no rovers in a column, no heavy snow, no snowdrifts, no snowfall, no snow on the road, the pavement or the rover lane, no startled people, no people vanishing, no static camera, no zoom, no glossy CGI look, no neon, no text, no logos, no readable license plates, no old buildings. No on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 4377,
+   "quote": 204
+  },
+  "vezd-S": {
+   "node": "node_sawycpt278",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "528ff6a0-25c1-4f1e-b74d-0996cbfc0dc3",
+    "baf649d3-b627-4b10-9527-9f977953c54b"
+   ],
+   "ptext": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. {{res:528ff6a0-25c1-4f1e-b74d-0996cbfc0dc3}} is the first frame of this shot and fixes the place, the camera and the light: a snowy winter afternoon at a curved white residential building, a glowing arched rover entrance low in its wall on the left, the dark rover lane with thin warm lines leading into the arch, the paved path with birch trees on the right, real people walking on that path. Keep this place, this framing and this light. {{res:baf649d3-b627-4b10-9527-9f977953c54b}} is the delivery rover only: the exact model - a knee-high rounded capsule in champagne brushed metal on four dark tyres. Its FRONT is the side with the black visor band and the two slim red light strips; its BACK is the plain side with a short black slot. Never copy the composition or background of {{res:baf649d3-b627-4b10-9527-9f977953c54b}}.\nAction: the rover in {{res:528ff6a0-25c1-4f1e-b74d-0996cbfc0dc3}} keeps rolling to the left along its lane at a calm brisk pace, wheels turning, and drives smoothly into the glowing arched entrance; by 2.5 s it is inside the arch and disappears into the warm light of the tunnel; it never stops, never reverses, never turns around. The rover keeps exactly the size it has in {{res:528ff6a0-25c1-4f1e-b74d-0996cbfc0dc3}}: small and knee-high, its roof at the knee of the people; it never grows. Meanwhile the people on the path on the right keep walking calmly at true human scale, in realistic winter coats, natural gait; they do not look at the rover and never step onto the rover lane. Camera: almost static at the same height, a very slow gentle drift to the left following the rover; no cut.\nStyle: grounded realism, photographed on a cinema camera, matte real materials, natural winter light, fine film grain, natural motion blur.\nMust not: no rover bigger than in {{res:528ff6a0-25c1-4f1e-b74d-0996cbfc0dc3}}, no second rover, no rover driving backwards, no rover stopping, no people vanishing or appearing from nowhere, no people on the rover lane, no startled people, no zoom, no glossy CGI look, no neon, no falling snow.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 2198,
+   "quote": 204
+  },
+  "solomka": {
+   "node": "node_vjyry55bg1",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "79c66967-0cef-4e72-ad5d-e4f1e3dc7925"
+   ],
+   "ptext": "Reference video: {{res:79c66967-0cef-4e72-ad5d-e4f1e3dc7925}}. Edit this video. Keep everything exactly as in the video: the same shots, cuts and timing, the same framing and camera moves, the same girl, her face, hair, clothes, movements and expression, the same gift box with the gold ribbon and the same lid, the same lift niche with the same words on its glass and its glowing ring, the same room, windows, Christmas tree and soft daylight.\nThe only change: the gift box is filled with red gift straw. When she lifts the lid off, the box is full almost to the rim with red crinkle-cut paper shreds - a fluffy nest of matte, pure saturated red paper filling, clearly visible above the edge of the box. The filling does not glow and nothing inside the box is a light source: no fairy lights, no sparkles, no glow; her face is lit only by the soft daylight of the room.\nMust not: an empty or dark box, kraft or brown paper, tissue paper, a glowing box.\nNo added on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1005,
+   "quote": 336
+  },
+  "gorod-S-720": {
+   "node": "node_x2e2q74eaw",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 4,
+   "refs": [
+    "547acce3-cae0-4f6a-82fa-2a6145c70ba6"
+   ],
+   "ptext": "Reference video: {{res:547acce3-cae0-4f6a-82fa-2a6145c70ba6}}. Recreate this video exactly, in higher quality. Keep everything exactly as in the video: the same single continuous shot, framing, high camera position and slow camera move, the same timing, the same winter embankment at a clear afternoon, the river with the granite parapet, the light stone pavement with the walking couple, the pedestrians on the far left sidewalk along the glass buildings, the dark rover lane with two thin warm lines, the row of low snowy hedges, the road with the champagne car driving along it, the flowing white buildings and glass towers. The same small knee-high champagne delivery rover drives along its own lane toward the camera, face first - the black visor band with the two red lights leading - with exactly the same small size, path and speed as in the video; it never grows, never reverses, never leaves its lane. Real people with natural gait and proportions. Sharp, clean, photographic detail, natural motion, fine film grain.\nNo added on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1078,
+   "quote": 704
+  },
+  "vezd-S2": {
+   "node": "node_hyy8krg6ft",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35",
+    "baf649d3-b627-4b10-9527-9f977953c54b"
+   ],
+   "ptext": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. {{res:e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35}} is the first frame of this shot and fixes the place, the camera and the light: a snowy winter afternoon at a curved white residential building, a glowing arched rover entrance low in its wall on the left, the dark rover lane with thin warm lines leading into the arch, the paved path with birch trees on the right, real people walking on that path. Keep this place, this framing and this light. {{res:baf649d3-b627-4b10-9527-9f977953c54b}} is the delivery rover only: the exact model - a knee-high rounded capsule in champagne brushed metal on four dark tyres. Its FRONT is the side with the black visor band and the two slim red light strips; its BACK is the plain side with a short black slot. Never copy the composition or background of {{res:baf649d3-b627-4b10-9527-9f977953c54b}}.\nAction: the rover in {{res:e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35}} keeps rolling to the left along its lane at a calm brisk pace, wheels turning, and drives smoothly into the glowing arched entrance; by 2.5 s it is inside the arch and disappears into the warm light of the tunnel; it never stops, never reverses, never turns around. The rover keeps exactly the size it has in {{res:e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35}}: small and knee-high, its roof at the knee of the people; it never grows. Meanwhile the people on the path on the right keep walking calmly at true human scale, in realistic winter coats, natural gait; they do not look at the rover and never step onto the rover lane. Camera: almost static at the same height, a very slow gentle drift to the left following the rover; no cut.\nStyle: grounded realism, photographed on a cinema camera, matte real materials, natural winter light, fine film grain, natural motion blur.\nMust not: no rover bigger than in {{res:e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35}}, no second rover, no rover driving backwards, no rover stopping, no people vanishing or appearing from nowhere, no people on the rover lane, no startled people, no zoom, no glossy CGI look, no neon, no falling snow.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 2198,
+   "quote": 204
+  },
+  "solomka-vverh": {
+   "node": "node_cjrbamev2h",
+   "mode": "first_last_frame",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 5,
+   "refs": [
+    "3adf6791-ed5e-482e-a11a-6f5ce4d46bdc"
+   ],
+   "ptext": "Continue exactly from the first frame: a little girl with long light hair in a cream knit sweater holds an open cream gift box full of red crinkle-cut paper straw, a matte pure red nest of paper shreds, in a bright modern apartment; a decorated Christmas tree and a large window with a snowy city behind her, soft winter daylight.\n0-1 s: she keeps looking down into the box at the red straw and smiles softly, holding the box still; the straw stays inside the box.\n1-5 s: the camera cranes up smoothly and steadily and tilts up, leaving her below: by 2.8 s she has left the bottom of the frame completely. The camera keeps rising past the top of the Christmas tree to the upper part of the tall window with the snowy city and the soft winter sky - a calm clean background - still rising slowly in the last frame.\nSame girl, same face, same box with the same red straw and the same room as the first frame. One continuous shot, no cuts.\nMust not: light or glow from the box, fairy lights in the box, kraft or brown paper, tissue paper, the girl looking at the camera, a second girl, a new gift, the camera returning to her.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1168,
+   "quote": 255
+  },
+  "extend-1.6": {
+   "node": "node_bsrsacramf",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "2a9a923b-920b-4e71-ad64-6b40f69496d6"
+   ],
+   "ptext": "Extend {{res:2a9a923b-920b-4e71-ad64-6b40f69496d6}}: continue this exact shot seamlessly from its last frame - the same girl with long light hair in the cream knit sweater holding the open cream gift box full of matte red crinkle-cut paper straw, the same apartment, the Christmas tree and the large window with the snowy city, the same soft winter daylight, the same lens and the same smooth motion.\n0-1 s: she keeps looking down into the box at the red straw and smiles softly; the straw stays inside the box.\n1-4 s: the camera cranes up smoothly and steadily and tilts up, leaving her below: by 2.5 s she has left the bottom of the frame completely. The camera keeps rising past the top of the Christmas tree to the upper part of the tall window with the snowy city and the soft winter sky - a calm clean background - still rising slowly in the last frame.\nOne continuous shot, no cuts. Must not: light or glow from the box, fairy lights in the box, kraft or brown paper, tissue paper, the girl looking at the camera, a second girl, a new gift, the camera returning to her.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1122,
+   "quote": 252
+  },
+  "vezd-S2-720": {
+   "node": "node_gsk7860t2h",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 4,
+   "refs": [
+    "3c486f9a-d71d-422f-a4df-a3ce6213b2d1"
+   ],
+   "ptext": "Reference video: {{res:3c486f9a-d71d-422f-a4df-a3ce6213b2d1}}. Recreate this video exactly, in higher quality. Keep everything exactly as in the video: the same single continuous shot, framing, camera position and gentle camera move, the same timing, the same snowy winter afternoon at the curved white residential building with the glowing arched rover entrance on the left, the dark rover lane with thin warm lines, the paved path with birch trees, lamps and the skyline, and the same people walking on the path at the same pace. The same small knee-high champagne delivery rover drives left along its lane, face first - the black visor band with the red lights leading - with exactly the same small size, path and speed as in the video, and rolls into the arched entrance; it never grows, never reverses. Real people with natural gait and proportions. Sharp, clean, photographic detail, natural motion, fine film grain.\nNo added on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 974,
+   "quote": 704
+  },
+  "extend-3": {
+   "node": "node_h94h0g0xbe",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "771b9335-9c4f-4f6f-88c6-209c23995b3d"
+   ],
+   "ptext": "Extend {{res:771b9335-9c4f-4f6f-88c6-209c23995b3d}}: continue this exact shot seamlessly from its last frame - the same girl with long light hair in the cream knit sweater holding the open cream gift box full of matte red crinkle-cut paper straw, the same apartment, the Christmas tree and the large window with the snowy city, the same soft winter daylight, the same lens and the same smooth motion.\n0-1 s: she keeps looking down into the box at the red straw and smiles softly; the straw stays inside the box.\n1-4 s: the camera cranes up smoothly and steadily and tilts up, leaving her below: by 2.5 s she has left the bottom of the frame completely. The camera keeps rising past the top of the Christmas tree to the upper part of the tall window with the snowy city and the soft winter sky - a calm clean background - still rising slowly in the last frame.\nOne continuous shot, no cuts. Must not: light or glow from the box, fairy lights in the box, kraft or brown paper, tissue paper, the girl looking at the camera, a second girl, a new gift, the camera returning to her.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1122,
+   "quote": 294
+  },
+  "gorod-S-720still": {
+   "node": "node_38ew3m38tv",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 4,
+   "refs": [
+    "9b51862c-9b74-4314-a2e6-997f55774f15",
+    "baf649d3-b627-4b10-9527-9f977953c54b"
+   ],
+   "ptext": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} is the first frame of this shot and fixes the place and the high camera position: the winter embankment of a city of the future at a clear afternoon seen from about six metres above the pavement - the river with the granite parapet, the light stone pavement with the walking couple, the far sidewalk on the left side of the road along the glass buildings with many real pedestrians in winter coats walking there, the dark rover lane with two thin warm lines between the pavement and the row of low snowy hedges, the road with the champagne car on the other side of the hedges, the flowing white buildings and the sculpted glass towers in the haze, a light dusting of fresh snow on the hedges, lawns, tree branches and along the parapet; the road, the pavement and the rover lane are clean and dry; no falling snow; and the small rover already in its lane beyond the couple, facing the camera. The size of the rover in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} is its true size: a small knee-high rover, its roof at the knee of an adult, much smaller than the car; it keeps exactly this size relative to the people for the whole shot and never grows. Keep this place, this high point of view, this light snow and this light. {{res:baf649d3-b627-4b10-9527-9f977953c54b}} is the delivery rover only: the exact model - a knee-high rounded capsule in champagne brushed metal on four dark tyres. Its FRONT is its face: the side with the black visor band and the two slim red light strips. Its BACK is the plain side with only a short black slot and no lights. The rover always drives face first: the black visor band with the red lights always leads, pointing where it is going; the plain back with the short slot always trails. Never copy the composition or background of {{res:baf649d3-b627-4b10-9527-9f977953c54b}}. Camera: a high point of view about six metres above the pavement, as from a crane, looking gently down along the embankment, medium-wide, the whole width of the street in frame: the pavement with people, the rover lane, the hedges, the road, the parapet and the river. One slow, smooth crane move: the camera holds its height and slowly rises higher while tilting down a little, so the whole embankment stays in frame and the approaching rover remains small; the camera never descends and never moves toward the rover. Action: in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} the rover faces the camera with its black visor and red lights, so it drives TOWARD the camera, face first: from the start it rolls forward along its own lane between the two warm lines, out of the depth of the embankment toward us, at a calm brisk pace, wheels turning forward, never stopping, never reversing, the visor with the red lights toward the camera the whole time. The lane is separated from the road by the continuous row of hedges: the rover stays inside its lane all the time, never touches or crosses the hedges, never goes onto the road and never onto the pavement. It passes the walking couple at a safe distance; the couple walks naturally; the pedestrians on the far left sidewalk keep walking along the buildings, nobody walks on the road; a quiet rounded electric car glides by on the road beyond the hedges. Exactly one rover. The rover stays small in the frame, seen from above together with the street and the people. Style: grounded realism, photographed on a cinema camera, matte real materials, natural light, fine film grain, natural motion blur. Must not: no close-up of the rover, no rover bigger than in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}}, no people on the road, no rover driving backwards, no rover driving away from the camera, no plain back of the rover facing the camera, no rover crossing the hedges, no rover on the road or on the pavement, no rover leaving its lane, no rover stopping or turning around, no low camera, no ground-level or rover-height camera, no second rover, no rovers in a column, no heavy snow, no snowdrifts, no snowfall, no snow on the road, the pavement or the rover lane, no startled people, no people vanishing, no static camera, no zoom, no glossy CGI look, no neon, no text, no logos, no readable license plates, no old buildings. No on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 4377,
+   "quote": 352
+  },
+  "gorod-S-1080": {
+   "node": "node_cepj2gxan9",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "1080p",
+   "dur": 4,
+   "refs": [
+    "9b51862c-9b74-4314-a2e6-997f55774f15",
+    "baf649d3-b627-4b10-9527-9f977953c54b"
+   ],
+   "ptext": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} is the first frame of this shot and fixes the place and the high camera position: the winter embankment of a city of the future at a clear afternoon seen from about six metres above the pavement - the river with the granite parapet, the light stone pavement with the walking couple, the far sidewalk on the left side of the road along the glass buildings with many real pedestrians in winter coats walking there, the dark rover lane with two thin warm lines between the pavement and the row of low snowy hedges, the road with the champagne car on the other side of the hedges, the flowing white buildings and the sculpted glass towers in the haze, a light dusting of fresh snow on the hedges, lawns, tree branches and along the parapet; the road, the pavement and the rover lane are clean and dry; no falling snow; and the small rover already in its lane beyond the couple, facing the camera. The size of the rover in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} is its true size: a small knee-high rover, its roof at the knee of an adult, much smaller than the car; it keeps exactly this size relative to the people for the whole shot and never grows. Keep this place, this high point of view, this light snow and this light. {{res:baf649d3-b627-4b10-9527-9f977953c54b}} is the delivery rover only: the exact model - a knee-high rounded capsule in champagne brushed metal on four dark tyres. Its FRONT is its face: the side with the black visor band and the two slim red light strips. Its BACK is the plain side with only a short black slot and no lights. The rover always drives face first: the black visor band with the red lights always leads, pointing where it is going; the plain back with the short slot always trails. Never copy the composition or background of {{res:baf649d3-b627-4b10-9527-9f977953c54b}}. Camera: a high point of view about six metres above the pavement, as from a crane, looking gently down along the embankment, medium-wide, the whole width of the street in frame: the pavement with people, the rover lane, the hedges, the road, the parapet and the river. One slow, smooth crane move: the camera holds its height and slowly rises higher while tilting down a little, so the whole embankment stays in frame and the approaching rover remains small; the camera never descends and never moves toward the rover. Action: in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}} the rover faces the camera with its black visor and red lights, so it drives TOWARD the camera, face first: from the start it rolls forward along its own lane between the two warm lines, out of the depth of the embankment toward us, at a calm brisk pace, wheels turning forward, never stopping, never reversing, the visor with the red lights toward the camera the whole time. The lane is separated from the road by the continuous row of hedges: the rover stays inside its lane all the time, never touches or crosses the hedges, never goes onto the road and never onto the pavement. It passes the walking couple at a safe distance; the couple walks naturally; the pedestrians on the far left sidewalk keep walking along the buildings, nobody walks on the road; a quiet rounded electric car glides by on the road beyond the hedges. Exactly one rover. The rover stays small in the frame, seen from above together with the street and the people. Style: grounded realism, photographed on a cinema camera, matte real materials, natural light, fine film grain, natural motion blur. Must not: no close-up of the rover, no rover bigger than in {{res:9b51862c-9b74-4314-a2e6-997f55774f15}}, no people on the road, no rover driving backwards, no rover driving away from the camera, no plain back of the rover facing the camera, no rover crossing the hedges, no rover on the road or on the pavement, no rover leaving its lane, no rover stopping or turning around, no low camera, no ground-level or rover-height camera, no second rover, no rovers in a column, no heavy snow, no snowdrifts, no snowfall, no snow on the road, the pavement or the rover lane, no startled people, no people vanishing, no static camera, no zoom, no glossy CGI look, no neon, no text, no logos, no readable license plates, no old buildings. No on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 4377,
+   "quote": 1092
+  },
+  "cityhq-seedream55": {
+   "node": "node_zkxpjrn6v1",
+   "mode": "i2i",
+   "model": "seedream_5.5",
+   "res": "3K",
+   "refs": [
+    "9b51862c-9b74-4314-a2e6-997f55774f15"
+   ],
+   "ptext": "Recreate this exact image as a high-resolution, razor-sharp photograph. Keep everything identical: the same composition, camera height and angle, framing, street layout, buildings, cars, trees, snow, weather, lighting and colours. Keep the small delivery rover exactly where it is, at exactly the same small size, with the same design, colours and direction. Keep every person in the same place, pose, gesture and clothing - do not add, remove or move anyone or anything.\nOnly raise the quality: crisp fine detail everywhere, true photographic texture, no AI smoothness. Every person is a realistic human with a fully rendered natural face - clear eyes, nose, mouth, skin texture and hair - plus natural hands and detailed clothing fabric, even on small distant figures; no blurred, smeared, melted or doll-like faces. Sharp windows and facades, sharp car details, real snow texture on the ground and on surfaces.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "quote": 80
+  },
+  "cityhq-nbpro": {
+   "node": "node_tap7gc3tqz",
+   "mode": "i2i",
+   "model": "gemini_3_image_pro",
+   "res": "4K",
+   "refs": [
+    "9b51862c-9b74-4314-a2e6-997f55774f15"
+   ],
+   "ptext": "Recreate this exact image as a high-resolution, razor-sharp photograph. Keep everything identical: the same composition, camera height and angle, framing, street layout, buildings, cars, trees, snow, weather, lighting and colours. Keep the small delivery rover exactly where it is, at exactly the same small size, with the same design, colours and direction. Keep every person in the same place, pose, gesture and clothing - do not add, remove or move anyone or anything.\nOnly raise the quality: crisp fine detail everywhere, true photographic texture, no AI smoothness. Every person is a realistic human with a fully rendered natural face - clear eyes, nose, mouth, skin texture and hair - plus natural hands and detailed clothing fabric, even on small distant figures; no blurred, smeared, melted or doll-like faces. Sharp windows and facades, sharp car details, real snow texture on the ground and on surfaces.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "quote": 225
+  },
+  "extend-3b": {
+   "node": "node_aqsddfer06",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "a8d613d8-ee4c-4a48-b2ae-2c513ade39b7"
+   ],
+   "ptext": "Extend {{res:a8d613d8-ee4c-4a48-b2ae-2c513ade39b7}}: Extend this video. The camera slowly and smoothly cranes up and tilts up, leaving the girl below, rising to the upper part of the tall window with the snowy city and the soft winter sky. Everything else stays the same. One continuous shot, no cuts. No light or glow from the box.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 378,
+   "quote": 294
+  },
+  "extend-3ff": {
+   "node": "node_gae157ems7",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "480p",
+   "dur": 4,
+   "refs": [
+    "771b9335-9c4f-4f6f-88c6-209c23995b3d",
+    "aecb84b7-aaf7-4f82-927e-ffd6245446fe"
+   ],
+   "ptext": "Extend {{res:771b9335-9c4f-4f6f-88c6-209c23995b3d}}. The new video starts exactly on {{res:aecb84b7-aaf7-4f82-927e-ffd6245446fe}}: this image is the first frame of the new video - it is the exact last frame of the reference video, same framing, same position of the girl and the box, no jump. continue this exact shot seamlessly from its last frame - the same girl with long light hair in the cream knit sweater holding the open cream gift box full of matte red crinkle-cut paper straw, the same apartment, the Christmas tree and the large window with the snowy city, the same soft winter daylight, the same lens and the same smooth motion.\n0-1 s: she keeps looking down into the box at the red straw and smiles softly; the straw stays inside the box.\n1-4 s: the camera cranes up smoothly and steadily and tilts up, leaving her below: by 2.5 s she has left the bottom of the frame completely. The camera keeps rising past the top of the Christmas tree to the upper part of the tall window with the snowy city and the soft winter sky - a calm clean background - still rising slowly in the last frame.\nOne continuous shot, no cuts. Must not: light or glow from the box, fairy lights in the box, kraft or brown paper, tissue paper, the girl looking at the camera, a second girl, a new gift, the camera returning to her.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1362,
+   "quote": 294
+  },
+  "vezdhq-seedream55": {
+   "node": "node_8bcg4adnq4",
+   "mode": "i2i",
+   "model": "seedream_5.5",
+   "res": "3K",
+   "refs": [
+    "e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35"
+   ],
+   "ptext": "Recreate this exact image as a high-resolution, razor-sharp photograph. Keep everything identical: the same composition, camera height and angle, framing, the residential building and its entrance arch, the street, cars, trees, snow, weather, lighting and colours. Keep the small delivery rover exactly where it is, at exactly the same small size, with the same design, colours and direction. Keep every person in the same place, pose, gesture and clothing - do not add, remove or move anyone or anything.\nOnly raise the quality: crisp fine detail everywhere, true photographic texture, no AI smoothness. Every person is a realistic human with a fully rendered natural face - clear eyes, nose, mouth, skin texture and hair - plus natural hands and detailed clothing fabric, even on small distant figures; no blurred, smeared, melted or doll-like faces. Sharp windows and facades, sharp car details, real snow texture on the ground and on surfaces.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "quote": 80
+  },
+  "vezdhq-nbpro": {
+   "node": "node_5gq50ke64z",
+   "mode": "i2i",
+   "model": "gemini_3_image_pro",
+   "res": "4K",
+   "refs": [
+    "e6a80fa1-8f4e-4f0e-8f85-3a9d69d4ca35"
+   ],
+   "ptext": "Recreate this exact image as a high-resolution, razor-sharp photograph. Keep everything identical: the same composition, camera height and angle, framing, the residential building and its entrance arch, the street, cars, trees, snow, weather, lighting and colours. Keep the small delivery rover exactly where it is, at exactly the same small size, with the same design, colours and direction. Keep every person in the same place, pose, gesture and clothing - do not add, remove or move anyone or anything.\nOnly raise the quality: crisp fine detail everywhere, true photographic texture, no AI smoothness. Every person is a realistic human with a fully rendered natural face - clear eyes, nose, mouth, skin texture and hair - plus natural hands and detailed clothing fabric, even on small distant figures; no blurred, smeared, melted or doll-like faces. Sharp windows and facades, sharp car details, real snow texture on the ground and on surfaces.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "quote": 225
+  },
+  "gorod-HQ-1080": {
+   "node": "node_0kvmdrxpcm",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "1080p",
+   "dur": 4,
+   "refs": [
+    "d8c81db4-13ae-480f-99ae-13b2a8b92cc0",
+    "baf649d3-b627-4b10-9527-9f977953c54b"
+   ],
+   "ptext": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. {{res:d8c81db4-13ae-480f-99ae-13b2a8b92cc0}} is the first frame of this shot and fixes the place and the high camera position: the winter embankment of a city of the future at a clear afternoon seen from about six metres above the pavement - the river with the granite parapet, the light stone pavement with the walking couple, the far sidewalk on the left side of the road along the glass buildings with many real pedestrians in winter coats walking there, the dark rover lane with two thin warm lines between the pavement and the row of low snowy hedges, the road with the champagne car on the other side of the hedges, the flowing white buildings and the sculpted glass towers in the haze, a light dusting of fresh snow on the hedges, lawns, tree branches and along the parapet; the road, the pavement and the rover lane are clean and dry; no falling snow; and the small rover already in its lane beyond the couple, facing the camera. The size of the rover in {{res:d8c81db4-13ae-480f-99ae-13b2a8b92cc0}} is its true size: a small knee-high rover, its roof at the knee of an adult, much smaller than the car; it keeps exactly this size relative to the people for the whole shot and never grows. Keep this place, this high point of view, this light snow and this light. {{res:baf649d3-b627-4b10-9527-9f977953c54b}} is the delivery rover only: the exact model - a knee-high rounded capsule in champagne brushed metal on four dark tyres. Its FRONT is its face: the side with the black visor band and the two slim red light strips. Its BACK is the plain side with only a short black slot and no lights. The rover always drives face first: the black visor band with the red lights always leads, pointing where it is going; the plain back with the short slot always trails. Never copy the composition or background of {{res:baf649d3-b627-4b10-9527-9f977953c54b}}. Camera: a high point of view about six metres above the pavement, as from a crane, looking gently down along the embankment, medium-wide, the whole width of the street in frame: the pavement with people, the rover lane, the hedges, the road, the parapet and the river. One slow, smooth crane move: the camera holds its height and slowly rises higher while tilting down a little, so the whole embankment stays in frame and the approaching rover remains small; the camera never descends and never moves toward the rover. Action: in {{res:d8c81db4-13ae-480f-99ae-13b2a8b92cc0}} the rover faces the camera with its black visor and red lights, so it drives TOWARD the camera, face first: from the start it rolls forward along its own lane between the two warm lines, out of the depth of the embankment toward us, at a calm brisk pace, wheels turning forward, never stopping, never reversing, the visor with the red lights toward the camera the whole time. The lane is separated from the road by the continuous row of hedges: the rover stays inside its lane all the time, never touches or crosses the hedges, never goes onto the road and never onto the pavement. It passes the walking couple at a safe distance; the couple walks naturally; the pedestrians on the far left sidewalk keep walking along the buildings, nobody walks on the road; a quiet rounded electric car glides by on the road beyond the hedges. Exactly one rover. The rover stays small in the frame, seen from above together with the street and the people. Style: grounded realism, photographed on a cinema camera, matte real materials, natural light, fine film grain, natural motion blur. Must not: no close-up of the rover, no rover bigger than in {{res:d8c81db4-13ae-480f-99ae-13b2a8b92cc0}}, no people on the road, no rover driving backwards, no rover driving away from the camera, no plain back of the rover facing the camera, no rover crossing the hedges, no rover on the road or on the pavement, no rover leaving its lane, no rover stopping or turning around, no low camera, no ground-level or rover-height camera, no second rover, no rovers in a column, no heavy snow, no snowdrifts, no snowfall, no snow on the road, the pavement or the rover lane, no startled people, no people vanishing, no static camera, no zoom, no glossy CGI look, no neon, no text, no logos, no readable license plates, no old buildings. No on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 4377,
+   "quote": 1092
+  },
+  "vezd-HQ-720": {
+   "node": "node_fx8xvv3dzw",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 4,
+   "refs": [
+    "2b21a820-513c-4fdb-b120-7d8ed0bb9d03",
+    "baf649d3-b627-4b10-9527-9f977953c54b"
+   ],
+   "ptext": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. {{res:2b21a820-513c-4fdb-b120-7d8ed0bb9d03}} is the first frame of this shot and fixes the place, the camera and the light: a snowy winter afternoon at a curved white residential building, a glowing arched rover entrance low in its wall on the left, the dark rover lane with thin warm lines leading into the arch, the paved path with birch trees on the right, real people walking on that path. Keep this place, this framing and this light. {{res:baf649d3-b627-4b10-9527-9f977953c54b}} is the delivery rover only: the exact model - a knee-high rounded capsule in champagne brushed metal on four dark tyres. Its FRONT is the side with the black visor band and the two slim red light strips; its BACK is the plain side with a short black slot. Never copy the composition or background of {{res:baf649d3-b627-4b10-9527-9f977953c54b}}.\nAction: the rover in {{res:2b21a820-513c-4fdb-b120-7d8ed0bb9d03}} keeps rolling to the left along its lane at a calm brisk pace, wheels turning, and drives smoothly into the glowing arched entrance; by 2.5 s it is inside the arch and disappears into the warm light of the tunnel; it never stops, never reverses, never turns around. The rover keeps exactly the size it has in {{res:2b21a820-513c-4fdb-b120-7d8ed0bb9d03}}: small and knee-high, its roof at the knee of the people; it never grows. Meanwhile the people on the path on the right keep walking calmly at true human scale, in realistic winter coats, natural gait; they do not look at the rover and never step onto the rover lane. Camera: almost static at the same height, a very slow gentle drift to the left following the rover; no cut.\nStyle: grounded realism, photographed on a cinema camera, matte real materials, natural winter light, fine film grain, natural motion blur.\nMust not: no rover bigger than in {{res:2b21a820-513c-4fdb-b120-7d8ed0bb9d03}}, no second rover, no rover driving backwards, no rover stopping, no people vanishing or appearing from nowhere, no people on the rover lane, no startled people, no zoom, no glossy CGI look, no neon, no falling snow.\nNo on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 2198,
+   "quote": 352
+  },
+  "regen-gorod-720": {
+   "node": "node_wcbj6sx058",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 4,
+   "refs": [
+    "025b1016-9d11-489a-aa7b-9625f9b0c22b"
+   ],
+   "ptext": "Reference video: {{res:025b1016-9d11-489a-aa7b-9625f9b0c22b}}. Regenerate this exact shot in clean, sharp, high-detail quality. Keep the same camera move, the same framing and timing, the same city, embankment, road, river, bridge, snow and soft winter sunset light, and every element moving as it moves in the reference - with these corrections:\n- Every pedestrian walks naturally forward in the direction their body faces: people facing the camera walk toward the camera, people seen from behind walk away from it. Nobody walks backward or slides. This applies to every couple on the left sidewalk and on the far embankment.\n- The gold sports car drives along the road with real traction: its wheels visibly rotate and we see the rims and spokes spinning at a speed that matches its movement. The tires grip the asphalt; the car does not float or glide.\n- The small cream delivery rover on the bike lane keeps exactly its size, position and motion, its wheels turning.\nSharp natural faces, hands, coats and gait; crisp architecture, snow and water reflections; no noise, smearing or compression artifacts.\nOne continuous shot, no cuts. No on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1183,
+   "quote": 704
+  },
+  "regen-kvartira-1080": {
+   "node": "node_v6t531e21k",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "1080p",
+   "dur": 8,
+   "refs": [
+    "e0bb246e-cc97-4973-9f21-4ab055bd8bb6"
+   ],
+   "ptext": "Reference video: {{res:e0bb246e-cc97-4973-9f21-4ab055bd8bb6}}. This reference is a noisy low-quality video with compression artifacts and smeared details. Regenerate it in clean, sharp 1080p quality with every detail properly drawn. Keep everything else exactly as in the reference: the same shots and the same cut, the same girl with long light hair in the cream knit sweater, the same apartment, niche, gift box, Christmas tree and large window with the snowy city, the same soft winter daylight, the same lens, the same camera moves, the same actions and the same timing frame by frame. At the end the camera cranes up past the top of the Christmas tree to the upper part of the tall window, exactly as in the reference.\nDetail to restore: her face, eyes and hair strands, the knit texture, the cream box and gold ribbon, the matte red crinkle-cut paper straw strand by strand, the tree lights, the buildings and snow outside the window.\nMust not: light or glow from the box, fairy lights in the box, kraft or brown paper, tissue paper, the girl looking at the camera, a second girl, added objects, changed composition.\nNo added on-screen text, labels or stickers.",
+   "prompt_same": true,
+   "prompt_len": 1167,
+   "quote": 4368
+  },
+  "regen-solomka-720-8s": {
+   "node": "node_npjvcrstwq",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 8,
+   "refs": [
+    "9474cd3a-b763-4285-ae55-996b089a1fb8"
+   ],
+   "ptext": "Reference video: {{res:9474cd3a-b763-4285-ae55-996b089a1fb8}}. This reference is a noisy low-quality video with compression artifacts and smeared details. Regenerate it in clean, sharp quality with every detail properly drawn, and continue it.\n0-4 s: repeat the reference exactly - the same shots and the same cut, the same girl with long light hair in the cream knit sweater, the same apartment, niche and cream gift box, the same camera, actions and timing - but clean and detailed: her face, eyes and hair strands, the knit texture, the gold ribbon, the matte red crinkle-cut paper straw strand by strand, the Christmas tree lights, the snowy city behind the window.\n4-5 s: she keeps looking down into the open box at the red straw and smiles softly; the straw stays inside the box.\n5-8 s: the camera cranes up smoothly and steadily and tilts up, leaving her below: by 6.5 s she has left the bottom of the frame completely. The camera keeps rising past the top of the Christmas tree to the upper part of the tall window with the snowy city and the soft winter sky - a calm clean background - still rising slowly in the last frame.\nOne continuous camera move after the cut, no new cuts. Must not: light or glow from the box, fairy lights in the box, kraft or brown paper, tissue paper, the girl looking at the camera, a second girl, a new gift, the camera returning to her.\nNo added on-screen text, labels or stickers.",
+   "prompt_same": true,
+   "prompt_len": 1420,
+   "quote": 1056
+  },
+  "regen-gorodS-720": {
+   "node": "node_1f06q1vzag",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 4,
+   "refs": [
+    "547acce3-cae0-4f6a-82fa-2a6145c70ba6"
+   ],
+   "ptext": "Reference video: {{res:547acce3-cae0-4f6a-82fa-2a6145c70ba6}}. Regenerate this exact shot in clean, sharp, high-detail quality. Keep the same camera move, the same framing and timing, the same city, embankment, road, river, bridge, snow and soft winter sunset light, and every element moving as it moves in the reference - with these corrections:\n- Every pedestrian walks naturally forward in the direction their body faces: people facing the camera walk toward the camera, people seen from behind walk away from it. Nobody walks backward or slides. This applies to every couple on the left sidewalk and on the far embankment.\n- The gold sports car drives along the road with real traction: its wheels visibly rotate and we see the rims and spokes spinning at a speed that matches its movement. The tires grip the asphalt; the car does not float or glide.\n- The small cream delivery rover on the bike lane keeps exactly its size, position and motion, its wheels turning.\nSharp natural faces, hands, coats and gait; crisp architecture, snow and water reflections; no noise, smearing or compression artifacts.\nOne continuous shot, no cuts. No on-screen text, labels, stickers or signs.",
+   "prompt_same": true,
+   "prompt_len": 1183,
+   "quote": 704
+  },
+  "regen-kvartira-720": {
+   "node": "node_we9mm00xnz",
+   "mode": "m2v",
+   "model": "seedance_2.5",
+   "res": "720p",
+   "dur": 8,
+   "refs": [
+    "e0bb246e-cc97-4973-9f21-4ab055bd8bb6"
+   ],
+   "ptext": "Reference video: {{res:e0bb246e-cc97-4973-9f21-4ab055bd8bb6}}. This reference is a noisy low-quality video with compression artifacts and smeared details. Regenerate it in clean, sharp quality with every detail properly drawn. Keep everything else exactly as in the reference: the same shots and the same cut, the same girl with long light hair in the cream knit sweater, the same apartment, niche, gift box, Christmas tree and large window with the snowy city, the same soft winter daylight, the same lens, the same camera moves, the same actions and the same timing frame by frame. At the end the camera cranes up past the top of the Christmas tree to the upper part of the tall window, exactly as in the reference.\nDetail to restore: her face, eyes and hair strands, the knit texture, the cream box and gold ribbon, the matte red crinkle-cut paper straw strand by strand, the tree lights, the buildings and snow outside the window.\nMust not: light or glow from the box, fairy lights in the box, kraft or brown paper, tissue paper, the girl looking at the camera, a second girl, added objects, changed composition.\nNo added on-screen text, labels or stickers.",
+   "prompt_same": true,
+   "prompt_len": 1161,
+   "quote": 1408
+  }
+ }
+}

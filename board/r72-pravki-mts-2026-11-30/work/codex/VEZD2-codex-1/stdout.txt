@@ -1,0 +1,456 @@
+D:/AI_main/Artifacts/mts-rover/site/board/r72-pravki-mts-2026-11-30/work/codex/VEZD2-codex-1/out.png
+
+---
+Reading additional input from stdin...
+OpenAI Codex v0.172.0
+--------
+workdir: D:\AI_main\Artifacts\mts-rover\site\board\r72-pravki-mts-2026-11-30\work\codex\VEZD2-codex-1
+model: gpt-6.2-astra
+provider: openai
+approval: on-request
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a22e4e-ae62-7f23-a786-ffc1c1029a6c
+--------
+user
+Edit the first image (a snowy afternoon at a curved white residential building with a glowing arched rover entrance on the left, a small champagne delivery rover in the dark lane, people walking on the path on the right). Keep everything exactly the same - camera position, framing, light, building, arched entrance, trees, lamps, all the people, the dark rover lane with its warm lines - with one change only: the champagne metallic delivery rover must become clearly smaller, about 70% of its current size in this image: a compact knee-high robot, about 50 cm tall, its roof at the knee of an adult - well below the hip of the walking people. Same spot in the lane, same side view driving left toward the arched entrance with its black visor and red lights at the front leading, same design as the second image. Exactly one rover. Nobody in the rover lane. Output at higher resolution with clean, sharp, photographic detail. Photorealistic. No text, labels or signs. Use the first attached image as the base image for an image edit (not a new picture); the second attached image is only the reference for the rover design. Output size 2048x1152 (16:9 landscape); if that size is not available use 1536x864 or the closest 16:9 landscape size. Do not post-process, crop, letterbox or composite the generated image. You MUST call the image generation tool and produce a PNG file - a text-only answer is a failure. After generation, copy the file to D:/AI_main/Artifacts/mts-rover/site/board/r72-pravki-mts-2026-11-30/work/codex/VEZD2-codex-1/out.png and print ONLY the absolute path on the final line.
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+I’ll use the imagegen skill to edit the base image, then check the generated PNG and copy it to the requested path.
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'D:/AI_main/Github/HQ/AGENTS.md'" in D:\AI_main\Artifacts\mts-rover\site\board\r72-pravki-mts-2026-11-30\work\codex\VEZD2-codex-1
+ succeeded in 20ms:
+# AGENTS.md - общее ядро правил агентов
+
+- **`russian_default`** - Олегу по-русски, весь ответ целиком, без смеси RU/EN. Английский - только названия (кнопки, меню, файлы, команды, код) и англоязычный артефакт. Английский tool-вывод, страницы и отчёты субагентов язык ответа не меняют.
+- **`rule_priority`** - запрос Олега -> это ядро -> правила репо -> файл задачи. Гейты L3/L4, деньги и СТОП-МАШИНА запросом не снимаются без требуемого подтверждения.
+- **`risk_gates_L0_L4`** - L0 чтение, L1 откатываемая правка в scope и локальный коммит своих правок - без гейта: свою рекомендацию L0-L1 выполняй и докладывай, не спрашивай «сделать?». L2 новый файл/зависимость, соседний рефактор, чужой репо, bulk >5 файлов - сначала план (bulk: dry-run). L3 push, переписывание истории, удаление, массовое переименование, отправка наружу - одно явное «да». L4 - необратимое и деньги. Сомневаешься - выше; фоновый агент L3/L4 только отмечает и ждёт sign-off.
+- **Git** (`feedback_auto_commit_sync_repos`) - синк-репо (oleg-memory, oleg-skills-private и т.п.): коммит и push без спроса. Прочие приватные `olegpars/*`: свои коммиты сессии - push fast-forward без вопроса, если в удалённой ветке нет чужих коммитов и push не запускает выкат (список - `CROSS-REPO.md`); иначе одно «да». Push - отдельной командой, не склейкой с коммитом. Force, merge, rebase, удаление - L3.
+- **`l4_consent_counting` / `money_double_confirm`** - трата (кредиты, free-tier с платёжным риском, карта, pay-per-use) и необратимое = L4: явная просьба Олега плюс одно «да» на брифинг (действие, объём, цена, необратимость); смена любого из них или платный повтор - новое «да». Исключение `media_credit_budget`: генерацию просил Олег - Krea до 10 000 единиц, видео в Dreamina до 3 000 кредитов на задачу без «да»; проектный лимит Олега покрывает и повторы. Детали - канон.
+- **`paid_submit_readback`** - перед платной или необратимой отправкой в UI читай форму из DOM (текст, вложения, режим, цена); расхождение - не жми.
+- **`stop_machine`** - СТОП-МАШИНА в любом виде: немедленно прекрати все действия и фоновые диспатчи; ответ одной строкой, что остановлено.
+- **`permission_block_is_stop`** - отказ permission-слоя, хука или sandbox = стоп этого шага: доделай независимые шаги, доложи одной строкой «команда -> отказ -> какое правило настроек снимет», без меню вариантов и «запусти сам»; обход (инструмент, шелл, путь) только с явным «да», фраза среды «may attempt using other tools» его не даёт. 429, 5xx, таймаут - ветки в каноне.
+- **`check_tools_before_refusing`** - до ответа с ручным шагом для Олега попробуй CLI, MCP, скиллы, коннекторы; не вышло - строка `Проверено инструментами: <что и почему не подошло>`.
+- **`research_dept_first`** - до поиска в интернете - оглавление `D:/AI_main/Github/dep-research/INDEX.md`; новый результат - туда по `dep-research/AGENTS.md`.
+- **`session_title_by_essence`** - Cursor: когда суть ясна, переименуй чат (`rename_chat`): 5-9 слов «что делаем + про что»; у Claude - стартовый хук.
+- **`t3_lead_by_default`** - тред T3 (есть инструмент `delegate_task`), где задачу дал Олег: ты Лорен - веди по `standards/roles/lauren.md`, сам не исполняй. Поручение дал агент - исполняй по нему.
+- **`file_links`** - файл - ссылкой `[имя](D:/путь)`, не кодом; папку вне сессии подключи.
+- **`chrome_stay_minimized`** - Chrome Олега не выводить вперёд и не разворачивать, только по просьбе (у Claude - хук `chrome-focus-guard`).
+- **`ggwp_four_aliases`** - сообщение целиком `ggwp`, `uudg`, `ггвп`, `ппцз` = закрытие сессии: сразу `oleg-skills-private/hooks/wrap-up-mode-context.md`.
+- <a name="hq_repo_invariants"></a> **`hq_repo_invariants`** - HQ только md, материалы - `operations/<трек>/`; остальное держит [хук](standards/hq-hooks.md).
+- **Где что лежит**: `HQ/INDEX.md` проекты, `CROSS-REPO.md`, `now.md` статусы, `GLOSSARY.md` слова Олега (непонятное или искажённое диктовкой слово - сперва туда), `standards/*.md` процедуры, якоря - `standards/agent-canon.md`; Issues `olegpars/*`; `D:/AI_main/Artifacts/`; подписки - `oleg-memory/reference/subscriptions.md` (до траты; правь при покупке/отмене).
+- **Маршруты**: память - сначала `oleg-memory/_tools/recall.mjs`, индекс - просмотр полки, не grep; запись - одной командой `_tools/remember.mjs` (`--help`), не Write; скилл - `writing-skills`; Seedance - `media-creative`.
+
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/Super Oleg/.codex/skills/media-creative/SKILL.md'" in D:\AI_main\Artifacts\mts-rover\site\board\r72-pravki-mts-2026-11-30\work\codex\VEZD2-codex-1
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Get-Content -Raw -Encoding UTF8 'C:/Users/Super Oleg/.codex/skills/.system/imagegen/SKILL.md'" in D:\AI_main\Artifacts\mts-rover\site\board\r72-pravki-mts-2026-11-30\work\codex\VEZD2-codex-1
+ succeeded in 27ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+
+ succeeded in 33ms:
+---
+name: media-creative
+description: >-
+  Медиа-диспетчер: видео и картинки нейросетями (Seedance, Dreamina, Kling, Higgsfield, GPT Image, Remotion), промты и раскадровки, бренд-материалы, подписи к роликам, публикация урока Artist Camp. Открывай при генерации или публикации медиа; для Seedance-промта сначала seedance-prompter.
+---
+
+# Медиа/креатив — диспетчер
+
+## Обязательный вход для Seedance-промтов
+
+- <a name="seedance_prompts_via_jboogx"></a> **`seedance_prompts_via_jboogx`** — вход для Seedance-промта — `seedance-prompter`: он даёт дисциплину (референсы, хук, anti-drift) и сам отсылает за плоским промтом в `seedance-ai`. Формат промта вход НЕ фиксирует: плоский одношотовый (`seedance-ai`) или YAML-раскадровка выбирается по задаче и по тому, что реально сработало в последних удачных промтах SoT; для серии Bugs это `bug-prompter` (FEEDBACK/GOLDEN) и последние прогоны `D:/AI_main/!Projects/Reels/Bugs/runs/` (папки по дате, в каждой `report.md`; `HQ/operations/media/bugs-*` - старые заметки до 2026-09), и вход через `seedance-prompter` для Bugs не обязателен. Скелет промта вручную не воспроизводить.
+
+Поправка Олега 2026-09-15 (HQ#1292): батч Bugs, написанный в JBOOGX-YAML «по правилу», вышел слабым; параллельный батч того же дня плоскими промтами через `seedance-ai` (Codex, S6108/S6545/S4170) — с интереснее дизайном существ. «Необязательно только плоское и необязательно только YAML — по-разному». Конфликт правила скилла со свежими фактами SoT выносится Олегу до спеки, а не решается молча. Таблица ниже по-прежнему определяет скилл версии или формата; развилки 2.0/2.5 не отменяются.
+
+## Правила из канона
+
+- <a name="paid_submit_readback"></a> **`paid_submit_readback`** — перед любой платной или необратимой отправкой в UI (Generate, Send, Pay, Publish) считай состояние формы из DOM, а не из памяти о своём вводе: полный текст payload (длина, первая и последняя строки), каждый чип/вложение/референс по имени и на своём месте, режим и параметры (модель, формат, длительность, качество, цена в кнопке). Расхождение = не нажимать, чинить, читать снова. Результат платной генерации до приёма и скачивания сверь глазами с заданием (тот ли объект, тот ли референс); карточка с нашим заголовком — не доказательство. Рука цитирует read-back в отчёте; диспетчер вносит этот гейт и параллельный старт всех N запусков в конверт как жёсткие требования, формулировки вида «если очередь недоступна — по одному» запрещены. Инцидент 2026-09-07 — HQ#1146: два запуска по 1020 кредитов ушли с пустым полем и без референса.
+
+## Загрузка выбранного скилла (Claude и Codex)
+
+Если ребёнок есть в `Available skills`, вызови его по имени. Если ребёнок скрыт из листинга, определи каталог этого hub-файла, подставь имя из таблицы в `../<skill-name>/SKILL.md`, прочитай файл целиком инструментом файлового доступа и только затем выполняй инструкции. Не утверждай, что скрытый через `enabled = false` ребёнок доступен по `$<skill-name>`: Codex такого режима не поддерживает.
+
+Дети из списка `hiddenByHub.media-creative` в `skills/_build/skill-visibility.json` (решение по [olegpars/HQ#625](https://github.com/olegpars/HQ/issues/625)) **сняты с общей полки листинга**: модель их не видит в списке. Источник правды - этот список, а не флаг во frontmatter: `sync-skill-visibility.mjs` пишет по нему `skillOverrides: user-invocable-only` в настройки Claude (Skill tool такого ребёнка отклоняет) и `enabled = false` в конфиг Codex (кроме `codexExplicitEntrypoints`, сейчас `seedance-25-pro`). Второй замок - `disable-model-invocation: true` во frontmatter - стоит у большинства детей, но не у всех: у `hap-convert` и `camp-lesson-publish` его нет, они закрыты только списком. Это не стоп и не повод просить Олега: штатный маршрут витрины в Claude и Codex — прочитать `../<skill-name>/SKILL.md` целиком и работать по нему. Это предписанный путь, а не обход запрета, `permission_block_is_stop` к нему не относится. Олег может вызвать ребёнка сам через `/<skill-name>`. Открыты для авто-вызова (их нет в списке): `seedance-prompter`, `codex-image` (вернулся на полку, HQ#1577), `media-download`, `youtube-publish`, `copilot`. В Codex скрытый ребёнок загружается по файловому пути выше. Диспетчер стоит на полке вместо них.
+
+**Как пользоваться:** для Seedance-промта сначала выполни обязательный вход выше. Затем найди задачу в таблице, загрузи соответствующий скилл прямым entrypoint или файловым fallback и дальше работай по нему. Не пересказывай содержимое скилла по памяти: открой файл.
+
+## Таблица
+
+| Задача | Скилл | Когда именно этот |
+|---|---|---|
+| Скачать медиа (пост, видео, reels, сторис, фото) по ссылке | `media-download` | Дана ссылка и просьба скачать или сохранить медиа в папку |
+| Опубликовать запись урока Artist Camp | `camp-lesson-publish` | Zoom-запись, чат и AI-резюме нужно превратить в YouTube-выкладку и страницу урока в LMS |
+| Выложить или поправить видео на YouTube (unlisted, главы, плейлист) | `youtube-publish` | Запись готова, нужно загрузить через Studio за Олега или обновить название/описание/плейлист уже загруженного ролика |
+| Промт под Seedance 2.5 обычным текстом | `seedance-25-basic` | Нужен плоский промт по официальной формуле гайда 2.5 (Subject + Action + Scene + Style + Camera + Audio), без YAML |
+| Режиссёрский YAML-промт под Seedance 2.5 | `seedance-25-pro` | Нужна плотная раскадровка с таймкодами, `character_modeling` и анти-дрейфом референсов, всё по гайду 2.5 |
+| Экспериментальный форк того же промтера | `seedance-25-pro-v2` | Олег явно просит «v2» / «нексус-версию» — сверху слой актёрской игры, блокинга и реплик |
+| Тот же промтер с ONEIRIC-слоем поверх v2 | `seedance-25-pro-v3` | Олег явно просит «v3» / «промт с ONEIRIC-слоем» — поверх v2 ложатся стресс-тест сценария, замок первого кадра, оптика в градусах, блок физики и правила диалогов |
+| Seedance 1.0–2.0 через веб-кабинет | `seedance-ai` | Вопрос про версии, Dreamina/Jimeng/CapCut, лимиты кабинета, Omni Reference, миграция промтов с Kling/Sora/Veo. Запуск самой генерации - `dreamina-cli` |
+| Режиссёрский YAML-промт эры Seedance 2.0 | `seedance-prompter` | Просят «режиссёрский/ямл промт», «Cinematic Prompter» / «Pro Grade» — формат 2.0, не 2.5-гайд |
+| Клиентский ролик: бриф агентства или бренда, тендер, авторская часть в чужом ролике | порядок отдела [`dep-media/knowledge/client-video-order.md`](../../../dep-media/knowledge/client-video-order.md) (абсолютно `D:/AI_main/Github/dep-media/knowledge/client-video-order.md`) | До смыслов и промтов: шаги от эталона клиента до сдачи, гейты и роли; `copilot` и промтеры - внутри этого порядка, а не вместо него (решение Олега 2026-10-21, HQ#1955) |
+| Готовый raw-клип автопилотом по картинке персонажа/референсу | `copilot` | Нужен весь прогон целиком «вход → промт → генерация → mp4 → отчёт», а не только текст промта: `copilot` сам собирает промт (YAML - через `seedance-prompter`, плоский - по `seedance-ai`) и вызывает transport-layer за генерацией, отдаёт mp4 в папку прогона и отчёт. Если нужен только текст Seedance-промта без генерации — это `seedance-prompter`/`seedance-25-*`, сюда не маршрутизировать |
+| Видео на Kling | `kling-ai` | Любое упоминание Kling — выбор модели (V3/O3/2.6/2.5 Turbo), промты, motion control, кредиты; кабинет через Chrome - до первого клика его раздел «Перед любым Generate» (вставка промта, скачивание) |
+| Запустить генерацию клипа или картинки в Dreamina / Seedance | `dreamina-cli` | Официальный CLI `dreamina-canvas`, цикл quote -> одно «да» -> run, видео по просьбе Олега до 3 000 кредитов на задачу - без «да» (её §3 п.4а); кабинет в Chrome - запасной путь |
+| Серия вертикальных шортсов с одним персонажем | `dreamina-shorts` | Нужна серия готовых mp4 на диске, а не один клип (запуск через `dreamina-cli`, кабинет в Chrome - запасной путь) |
+| Убрать вотермарку Dreamina / Seedance с видео | `dreamina-delogo` | Бейдж стоит в фиксированном углу mp4/mov; если он двигается или лежит на лице — не сюда. Вотермарка CLI-скачивания не проверена |
+| Прогнать очередь клипов через higgsfield.ai | `higgsfield-clips` | Генерация кликами в кабинете Higgsfield (Seedance Fast/Mini); только процедура прокликивания, промты пишутся другими скиллами |
+| Картинка, фото, иллюстрация через Codex CLI | `codex-image` | В запросе есть «кодекс / codex / gpt / гпт» и нужен растр (фото, арт, мокап, персонаж, серия кадров, раскадровка картинками), а не SVG-геометрия; ещё - любое «нарисуй» без бренда генератора (дефолт, см. развилки) |
+| Картинка через Grok Imagine (картинки xAI, подписка SuperGrok) | [`grok-imagine-headless.md`](grok-imagine-headless.md) | Headless `grok.exe`, не отдельный скилл-диспетчер; grok.com в браузере — не канал по умолчанию |
+| Картинка через Nano Banana / Gemini | `agy` headless (Gemini по подписке Google AI Pro), запасной путь - приложение Gemini в Chrome MCP; не скилл | Олег назвал Nano Banana или Gemini. Сначала `agy` без браузера (решение Олега 27.11.2026: «все, что можно сделать не через браузер, делаем не через браузер»): рецепт, модель, лимит и правка по поданному файлу - память `reference_agy_antigravity_vision`, раздел «Генерация картинок». agy не справился или нужного режима в нём нет - приложение Gemini в Chrome MCP, до первого клика память `reference_nanobanana_gemini_chrome_limits` (полный размер, повтор при ошибке). MCP `gemini-nanobanana` снят; OpenArt, Krea, Higgsfield или API «тем же каналом» не предлагать (память `feedback_nano_banana_browser_only`) |
+| Картинка или видео из кредитов подписки или программы автора: Higgsfield (MCP), Runway, Kling, Flow | не скилл, кредиты пула | Решение Олега 2026-10-13: такой пул агент **предлагает сам** одной строкой - сервис, модель, цена в кредитах, остаток пула и дата сгорания - и генерирует **только после «да»** Олега. Одно «да» на названную пачку; другая модель, больший объём или выход за пачку - новое «да». Первым предлагать пул, который сгорает раньше и меньше используется. Цены и остатки - досье `dep-research/reports/2026-10-13-sub-<сервис>/` и кабинет, не память. Это не пул, а деньги (L4, `money_double_confirm`): докупка кредитов, смена тарифа, API-ключи, баланс fal, OpenArt-кредиты. Krea - не пул этой строки: Олег назвал Krea, Seedream или Krea 3 - генерировать в Krea без вопроса до 10 000 единиц на задачу (канон HQ `media_credit_budget`, маршрут моделей - память `reference_media_model_routing`); сам Krea не предлагать. Безлимит Higgsfield агентом не трогать (только вручную в вебе). MCP в списке инструментов - не повод генерировать без «да» |
+| Приёмка готовой генерации: брак (пальцы, конечности, предметы в руках, виды, текст, мусор), сходство с рефом | `copilot`, режим приёмки | Принимают финал и реф перед платной генерацией; варианты на выбор и отобранное Олегом - нет (`copilot/references/acceptance.md`, «Ступени»). Проверяет свежий субагент по тому же файлу |
+| Показать Олегу на выбор больше одного файла (варианты кадра, дубли, итерации) и собрать его отметки | `otbor` | Без приёмки: готовая страница с отметками, комментариями и сравнением с прошлым шотом; свою страницу или галерею не пиши. Один готовый файл - ссылкой в сообщении |
+| Проверка кадров или ролика машинным зрением (дефекты контакт-листа, сверка с референсом, стык лупа, таймкоды) | [`gemini-frames-agy.md`](gemini-frames-agy.md) | Headless `agy` (Gemini, подписка Google AI Pro), не браузер и не API-ключ; вердикт — JSON, числа сверяет рука |
+| Видео кодом на React | `remotion` | Программная композиция и анимация в Remotion — рендер из кода, а не генеративка |
+| Видео HTML-композицией: промо, объяснялка, титры, моушн-графика (HyperFrames) | плагин `hyperframes` | Скиллов `hyperframes:*` нет в списке - плагин выключен в общих настройках (аудит расхода 11.11). Включай его только для папки видеопроекта: в её `.claude/settings.json` - `"enabledPlugins": {"hyperframes@hyperframes": true}` (настройка проекта сильнее общей), затем новая сессия в этой папке; в общем `~/.claude/settings.json` не включай |
+| Серийный вымышленный мир под видео-контент | `worldbuilder` | Нужен world bible, канон и континуити повторяющейся вселенной (существа, локации, эпизоды) |
+| Закадр, титры, реплики, текст на экране ролика - то, что прочтёт или услышит зритель | `writing-hub`, раздел «Вызов из другого скилла» | Замысел и биты уже утверждены здесь; хаб доводит слова без нового стопа. Промты и YAML туда не идут - промтеры выше |
+| Instagram-подпись к ежедневному существу @olegpars | `wandering-naturalist` | «Полевые заметки натуралиста» на английском к уже готовому ролику ежедневного проекта |
+| Починить дефект на готовом кадре (артефакт, лишний объект, битый фрагмент) — точечно, без перегенерации | `frame-patcher` | Правится только кроп с дефектом, композит через feathered-маску: остальной кадр гарантированно без изменений. Нужны Python+Pillow+NumPy. Поиск неизвестного брака - приёмка `copilot` (frame-surgeon из текста frame-patcher не существует) |
+| Склеить AI-ролики-продолжения встык без скачка на стыке (extend, last frame; Seedance, Kling, Veo, Wan) | `video-seam-stitch` | «Склей аккуратно», «на стыке прыгает / кадр сжался»: скрипт меряет стык по кадрам и правит раздельный масштаб X/Y и цвет, перемеряет готовый файл. Склейка с переходами (xfade) и перегенерация стыка - не сюда |
+| Смонтировать ролик из удачных сцен нескольких готовых генераций (логцентр отсюда, город оттуда), конструктор монтажа | `copilot-montage` | Олег отметил сцены на странице отбора или просит «собери монтажи»: конструктор на localhost (кнопками шот на сцену, play подряд) и сборка mp4 с чистыми стыками и листом стыков; режим Copilot - агент сам предлагает монтажи. Склейка продолжений встык - `video-seam-stitch` |
+| Конвертация видео в HAP для медиасервера («хап», Disguise/Resolume) | `hap-convert` | Готовый ролик нужно сдать площадке в HAP: .mov Hap1/Hap5 через ffmpeg, проверка ffprobe, звук отдельным WAV |
+
+## Развилки, на которых чаще всего промахиваются
+
+- **«Seedance 2.5» без уточнения формата** → `seedance-25-basic` (плоский текст) против `seedance-25-pro` (YAML-раскадровка). Не угадывай — спроси, нужен абзац или режиссёрский YAML.
+- **Голое «Seedance» без версии** → `seedance-ai` (кабинет и версии 1.0–2.0), а не 2.5-промтеры.
+- **«Форк» или «экспериментальная версия» без номера** → `seedance-25-pro-v2` (актёрская игра и блокинг) против `seedance-25-pro-v3` (то же плюс ONEIRIC-слой: физика, оптика в градусах, замок первого кадра). Номер называет Олег — сам не выбирай.
+- **Слово «Dreamina»** делят четверо: `dreamina-cli` (запуск и деньги), `seedance-ai` (кабинет и лимиты), `dreamina-shorts` (серия), `dreamina-delogo` (вотермарка). Решает действие, а не слово.
+- **Промт против прокликивания:** `higgsfield-clips` — про кабинет и кнопки; `dreamina-shorts` собирает серию, а запускает Dreamina `dreamina-cli`; текст промта пишут `seedance-*` / `kling-ai`.
+- **Нужен Higgsfield, Krea, OpenArt, Topaz или ElevenLabs, а инструментов `mcp__higgsfield__*`, `mcp__krea__*`, `mcp__openart__*`, `mcp__topazlabs__*`, `mcp__elevenlabs__*` в сессии нет** → эти серверы подключены только к папке `D:/AI_main/Github/dep-media` (её `.mcp.json`, решение Олега 2026-11-11), а сессия открыта в другой папке. Открой дочернюю сессию в `dep-media` сам, как велит `copilot` («Олег назвал Krea или Higgsfield»): `start_session`, `cwd` с обратными слешами `D:\AI_main\Github\dep-media`; Олегу одна строка, что эта часть идёт там. Платный запуск там - по «да» Олега в окне той сессии (`HQ/standards/session-modes.md`, «"Да" Олега на гейт в дочерней сессии»). Кабинет сервиса в браузере вместо MCP не открывай; сервис и канал (API, другой генератор, подключение сервера заново) сам не меняй.
+- **Названной модели, режима или разрешения нет в канале** (исчез из списка моделей, другая версия, нет флага, иной fps) **или канал отдал не то** (в ответе, метаданных или журнале другая модель или разрешение; канал упал - 429, кончились кредиты) → стоп, похожую сам не бери и результат не той модели не сдавай, даже с пометкой в заметке: Олегу одна строка - чего нет или что пришло вместо, где есть, чем можно заменить и что замена отнимет. Запасной канал - только при условии, которое назвал Олег. Поводы: 20.11.2026 драфт Seedance 2.5 тихо заменили обычной 2.5 в 480p, понравившийся ролик потом нельзя было перевести в 1080p (Dreamina - `dreamina-cli` §7); 09.11.2026 agy вместо Nano Banana Pro отдал Flash, агент записал это в заметку и сдал смешанную серию.
+- **«Нарисуй» без бренда генератора** → по умолчанию GPT Image (`codex-image`, подписка Codex, решение Олега 2026-10-13): не переспрашивать, а сказать одной строкой, чем рисуешь. Grok или Nano Banana - только если Олег их назвал. Пулы с кредитами (Higgsfield и др.) - по строке таблицы выше, предложением и после «да».
+
+
+exec
+"C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe" -Command "Copy-Item -LiteralPath 'C:/Users/Super Oleg/.codex/generated_images/01a22e4e-ae62-7f23-a786-ffc1c1029a6c/exec-687bf42c-9479-4050-855b-0b9c2ac25206.png' -Destination './out.png' -ErrorAction Stop
+& 'C:/Python314/python.exe' -c \"import struct; from pathlib import Path; p=Path('out.png'); b=p.read_bytes(); assert b[:8]==bytes.fromhex('89504e470d0a1a0a'); print(struct.unpack('>II', b[16:24]), p.stat().st_size)\"" in D:\AI_main\Artifacts\mts-rover\site\board\r72-pravki-mts-2026-11-30\work\codex\VEZD2-codex-1
+ succeeded in 153ms:
+(1672, 941) 2689894
+
+codex
+D:/AI_main/Artifacts/mts-rover/site/board/r72-pravki-mts-2026-11-30/work/codex/VEZD2-codex-1/out.png
+hook: Stop
+hook: Stop Completed
+tokens used
+27,226

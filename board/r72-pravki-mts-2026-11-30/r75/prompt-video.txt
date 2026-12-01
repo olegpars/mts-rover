@@ -1,0 +1,5 @@
+Follow @vid-1 exactly for camera motion, timing and the whole scene: the same road, lane lines, bushes, snow and people, moving the same way.
+The end frame is the last moment of the shot, when the rover has already driven past: the shot ends exactly on it.
+The small gold delivery rover from @img-1 moves along the dark lane between the two glowing lane lines exactly along the path and at the speed of the rover in @vid-1. It keeps the same compact shape all the time, as in the end frame: wide rounded rear, thin black strip with red lights at both ends, round wheel arches, four chunky black wheels. Its body never stretches or gets longer while it moves.
+Soft natural contact shadow under it. No glow, no halo, no light around its edges. Slight natural motion blur, the same softness as the rest of the shot.
+No on-screen text, labels, stickers or signs.

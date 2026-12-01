@@ -1,0 +1,652 @@
+{
+ "gorod": {
+  "node": "node_jmwbdv04yd",
+  "submitId": "3ee32f9a-2a27-4db1-aab5-7640ad8fbb64",
+  "quote": 336,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_jmwbdv04yd",
+      "submitId": "3ee32f9a-2a27-4db1-aab5-7640ad8fbb64",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "6bc3f4e8-9b17-47e6-ae0b-37c101e5ffec"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201043906DCC4FCF020F66E77D9F6"
+   }
+  }
+ },
+ "vezd": {
+  "node": "node_kr6dnk2vxr",
+  "submitId": "7a7db424-1c66-4f19-8ce1-e9bac62b469b",
+  "quote": 336,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_kr6dnk2vxr",
+      "submitId": "7a7db424-1c66-4f19-8ce1-e9bac62b469b",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "711410d8-270e-413b-80d2-80767eb07c15"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010439143DA5E080E424B7C5F8D8"
+   }
+  }
+ },
+ "final-A": {
+  "node": "node_ny00a2hqyb",
+  "submitId": "4c8043e4-703f-4cd5-b9ce-1cfdb6972fba",
+  "quote": 255,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_ny00a2hqyb",
+      "submitId": "4c8043e4-703f-4cd5-b9ce-1cfdb6972fba",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "3edd1b0f-95ca-4708-8d9f-f6caa9be8597"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201043922B1F18DC4DBBB5E31430E"
+   }
+  }
+ },
+ "final-B": {
+  "node": "node_zqt118w93w",
+  "submitId": "48876d21-8e56-44a1-8a2d-f5ed382b5c1d",
+  "quote": 255,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_zqt118w93w",
+      "submitId": "48876d21-8e56-44a1-8a2d-f5ed382b5c1d",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "5eb578de-a104-457c-b7e8-0127d67db501"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201043930B167B3E01B4D0C2D9940"
+   }
+  }
+ },
+ "gorod-2": {
+  "node": "node_cgdz0eh74s",
+  "submitId": "5ff03191-a136-4c6a-b49b-eaddd790d212",
+  "quote": 336,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_cgdz0eh74s",
+      "submitId": "5ff03191-a136-4c6a-b49b-eaddd790d212",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "83a2c073-aea9-4c35-8e97-6e37bbd899e6"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201044408B6D6F90108717E3DCCD1"
+   }
+  }
+ },
+ "final-C": {
+  "node": "node_j1sdm75v7n",
+  "submitId": "5d92d3c1-0008-40e4-ad07-4435621aca3b",
+  "quote": 306,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_j1sdm75v7n",
+      "submitId": "5d92d3c1-0008-40e4-ad07-4435621aca3b",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "0cb4c439-d6c7-4739-a2d4-0b713a3b09c7"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "2026120104441506DA334D512652816BD4"
+   }
+  }
+ },
+ "gorod-S": {
+  "node": "node_38e0ygk52w",
+  "submitId": "1d08e1d4-0621-4823-8d51-a4381a8828fe",
+  "quote": 204,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_38e0ygk52w",
+      "submitId": "1d08e1d4-0621-4823-8d51-a4381a8828fe",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "dead9e79-1e24-4a31-8234-17e7397922eb"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "2026120104590171173F657DC9232ED487"
+   }
+  }
+ },
+ "vezd-S": {
+  "node": "node_sawycpt278",
+  "submitId": "d8d0bb39-cf74-4345-a6a4-6e95f82bb09b",
+  "quote": 204,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_sawycpt278",
+      "submitId": "d8d0bb39-cf74-4345-a6a4-6e95f82bb09b",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "02a05308-3ad9-49e8-bcf4-287b8d5774e2"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010459091155793D01E2EB02D69B"
+   }
+  }
+ },
+ "solomka": {
+  "node": "node_vjyry55bg1",
+  "submitId": "d247f182-32b1-4211-b5e6-db01800a0b5d",
+  "quote": 336,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_vjyry55bg1",
+      "submitId": "d247f182-32b1-4211-b5e6-db01800a0b5d",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "24e17feb-a21e-4c4e-9970-7b7562bcd764"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "2026120105142069B25387044E796453B0"
+   }
+  }
+ },
+ "vezd-S2": {
+  "node": "node_hyy8krg6ft",
+  "submitId": "16d13866-0b39-41cc-a9a4-c40795c9799d",
+  "quote": 204,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_hyy8krg6ft",
+      "submitId": "16d13866-0b39-41cc-a9a4-c40795c9799d",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "cfb3d8fe-06c1-4bb6-9206-86a4fd289d65"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010519078F3A3E490C6E945ECAAC"
+   }
+  }
+ },
+ "gorod-S-720": {
+  "node": "node_x2e2q74eaw",
+  "submitId": "bb46b701-3219-4b6c-ad29-3c90daf1097e",
+  "quote": 704,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_x2e2q74eaw",
+      "submitId": "bb46b701-3219-4b6c-ad29-3c90daf1097e",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "976d9801-ad0e-44c1-8a03-13e1b61516da"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010520410C265D52973E82098F19"
+   }
+  }
+ },
+ "extend-1.6": {
+  "node": "node_bsrsacramf",
+  "submitId": "8e811637-b555-4345-8d3c-3809113a7c04",
+  "quote": 252,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_bsrsacramf",
+      "submitId": "8e811637-b555-4345-8d3c-3809113a7c04",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "f90f13c9-31c0-4bbb-91a2-3841547d944b"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201052458A5DDE1F9A0DF47F82704"
+   }
+  }
+ },
+ "vezd-S2-720": {
+  "node": "node_gsk7860t2h",
+  "submitId": "4f1e063f-d415-499a-8271-0763feb028e3",
+  "quote": 704,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_gsk7860t2h",
+      "submitId": "4f1e063f-d415-499a-8271-0763feb028e3",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "e5bc1eb0-cfdd-458b-abaf-6e6667ecc487"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201052527B4582F45D1603C25CC2F"
+   }
+  }
+ },
+ "extend-3": {
+  "node": "node_h94h0g0xbe",
+  "submitId": "c22e50f5-01f2-434d-a52e-dca6d673de18",
+  "quote": 294,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_h94h0g0xbe",
+      "submitId": "c22e50f5-01f2-434d-a52e-dca6d673de18",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "fb47f97f-a49a-4a10-a53e-0a7f7231d3dd"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201052613E32C63F6C8B80070C65D"
+   }
+  }
+ },
+ "cityhq-seedream55": {
+  "node": "node_zkxpjrn6v1",
+  "submitId": "e6015d21-3d8c-4425-8e1a-dfec87333fd6",
+  "quote": 80,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_zkxpjrn6v1",
+      "submitId": "e6015d21-3d8c-4425-8e1a-dfec87333fd6",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "d8c81db4-13ae-480f-99ae-13b2a8b92cc0"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201060007B1CD6082C153C8EBDABA"
+   }
+  }
+ },
+ "cityhq-nbpro": {
+  "node": "node_tap7gc3tqz",
+  "submitId": "2f6fdd58-c330-4651-89c0-556804b01f10",
+  "quote": 225,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_tap7gc3tqz",
+      "submitId": "2f6fdd58-c330-4651-89c0-556804b01f10",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "b5764fea-5b2d-4d26-8813-f3146bd5e540"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201060015B1CD6082C153C8EBE0D1"
+   }
+  }
+ },
+ "extend-3b": {
+  "node": "node_aqsddfer06",
+  "submitId": "63c8d862-d33d-4dc7-8f84-7f6766b964bc",
+  "quote": 294,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_aqsddfer06",
+      "submitId": "63c8d862-d33d-4dc7-8f84-7f6766b964bc",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "3ebd4a72-676d-486e-a7ba-fa463be31441"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010601394E84D7B1CA985BF8F75D"
+   }
+  }
+ },
+ "extend-3ff": {
+  "node": "node_gae157ems7",
+  "submitId": "6c5ae0fd-f35a-4f37-9ce8-1de11d7a3325",
+  "quote": 294,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_gae157ems7",
+      "submitId": "6c5ae0fd-f35a-4f37-9ce8-1de11d7a3325",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "ffe41062-442c-4dc5-a1b5-1d5dfd567952"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "2026120106094239E87B86F59A962DC767"
+   }
+  }
+ },
+ "vezdhq-seedream55": {
+  "node": "node_8bcg4adnq4",
+  "submitId": "b8717719-697e-4513-8953-a02bb5658be0",
+  "quote": 80,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_8bcg4adnq4",
+      "submitId": "b8717719-697e-4513-8953-a02bb5658be0",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "2b21a820-513c-4fdb-b120-7d8ed0bb9d03"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201073541F19A16DC715FE7831697"
+   }
+  }
+ },
+ "vezdhq-nbpro": {
+  "node": "node_5gq50ke64z",
+  "submitId": "bae8d9d0-749f-40fd-b08b-d31c13659d6a",
+  "quote": 225,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_5gq50ke64z",
+      "submitId": "bae8d9d0-749f-40fd-b08b-d31c13659d6a",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "39154a61-f2e5-417d-8325-6e9f6e62641b"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010735503F8D092F54D9C390D995"
+   }
+  }
+ },
+ "gorod-HQ-1080": {
+  "node": "node_0kvmdrxpcm",
+  "submitId": "c2abbf2f-7905-463a-bc7f-d58a77d4b3fb",
+  "quote": 1092,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_0kvmdrxpcm",
+      "submitId": "c2abbf2f-7905-463a-bc7f-d58a77d4b3fb",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "025b1016-9d11-489a-aa7b-9625f9b0c22b"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010749292747A190E792DCED63A7"
+   }
+  }
+ },
+ "vezd-HQ-720": {
+  "node": "node_fx8xvv3dzw",
+  "submitId": "c86d05c5-4a3f-46a6-ab65-62566ca41d10",
+  "quote": 352,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_fx8xvv3dzw",
+      "submitId": "c86d05c5-4a3f-46a6-ab65-62566ca41d10",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "7d628e12-6b6d-4280-8d16-6c78b0a83b12"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "202612010749380A9E8EB38F714B428B3F"
+   }
+  }
+ },
+ "regen-gorodS-720": {
+  "node": "node_1f06q1vzag",
+  "submitId": "963dbe70-531d-409e-b61c-722b41af0373",
+  "quote": 704,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_1f06q1vzag",
+      "submitId": "963dbe70-531d-409e-b61c-722b41af0373",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "8b7e866b-8df3-4ee3-ae7c-ee8f53c91ee1"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201082001505F2BA7DAB2B7FDF6A3"
+   }
+  }
+ },
+ "regen-kvartira-720": {
+  "node": "node_we9mm00xnz",
+  "submitId": "60495621-5c48-4ad0-88c1-abc6b75fcb48",
+  "quote": 1408,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_we9mm00xnz",
+      "submitId": "60495621-5c48-4ad0-88c1-abc6b75fcb48",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "a29ca083-2a94-4325-aa0f-8c12e77d1870"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201082009B7B407B8790E5017A0C5"
+   }
+  }
+ },
+ "regen-solomka-720-8s": {
+  "node": "node_npjvcrstwq",
+  "submitId": "7cd64911-5f7b-4333-a540-4019a193538f",
+  "quote": 1056,
+  "run": {
+   "schemaVersion": "1",
+   "ok": true,
+   "data": {
+    "items": [
+     {
+      "nodeId": "node_npjvcrstwq",
+      "submitId": "7cd64911-5f7b-4333-a540-4019a193538f",
+      "state": "accepted",
+      "resources": [
+       {
+        "resourceId": "c42a0f0a-5ceb-4517-9fb6-d12b9d8b6b5d"
+       }
+      ]
+     }
+    ]
+   },
+   "meta": {
+    "requestId": "20261201082017E339BEAC21D981006449"
+   }
+  }
+ }
+}

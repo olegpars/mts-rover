@@ -1,0 +1,14 @@
+Edit @Video1. Replace the small delivery rover driving toward the camera on the dark lane with the rover from @Image1; keep its exact path along the lane, its speed and how it grows as it comes closer.
+
+The rover faces the camera with its front: a smooth brushed champagne-gold panel under the rounded lid, with one thin straight black light strip and small red lights at both ends of the strip. Below the strip the front panel is plain and flat, softly lit, with no dark curved shape, no grille and no mouth. Low, wide and squat: the body is wider than it is tall, four chunky black tires stand outside the body under rounded fenders with thin red accents.
+
+REFERENCES:
+@Image1: use only for the rover's shape, proportions, brushed champagne-gold finish and the straight black light strip on its front. Do not take its background or lighting.
+
+KEEP:
+Everything else stays unchanged: the road, the glowing lane edges, the snowy bushes, the pedestrians, the camera movement and the warm low sunset light. The rover takes the same golden light as the rest of the scene.
+
+No on-screen text, labels, stickers or signs.
+
+AUDIO:
+Keep the original sound effects of @Video1. No background music, no score, no song, no soundtrack. No subtitles.
