@@ -1,0 +1,30 @@
+{
+ "model": "bytedance/seedance-2-5",
+ "draft": true,
+ "duration": 4,
+ "aspect_ratio": "16:9",
+ "reference_images": {
+  "image1_last_frame": "https://app-uploads.krea.ai/191ffb5f-df95-43fe-8a69-c158d042bf56/1796409996425-2a4d2067-da6d-41de-a7c9-bb4cc2efc3bf-start2-sd-1.jpeg",
+  "image1_src": "r79.../v13-draft-kamera/start2-sd-1.png md5 94abdd9a -> JPEG q94 2720x1530",
+  "image2_rover_list": "https://app-uploads.krea.ai/191ffb5f-df95-43fe-8a69-c158d042bf56/1796362712831-68a3ca33-9fac-44b2-b5bf-aa3c3855dcf2-rover-list.png"
+ },
+ "reference_videos": {
+  "video1": "https://app-uploads.krea.ai/191ffb5f-df95-43fe-8a69-c158d042bf56/1796410426186-f09d51fe-8f17-435d-a524-c84bb75bbe0c-ref-bloking-96k.mp4",
+  "local": "ref-bloking-96k.mp4",
+  "script": "_work/refy.py + _work/rover_box.py"
+ },
+ "draft_name": "draft-V-B1",
+ "seed": 303,
+ "prompt_file": "prompt-V-B.txt",
+ "preflight_units": 363.98,
+ "preflight_estimated": true,
+ "wave": 5,
+ "job_id": "4108112d-71fb-450a-bba1-30774ce45c1c",
+ "started_utc": "2026-12-04T18:54Z",
+ "status": "completed",
+ "why": "волна 5 Б: видео-реф блокинг (постеризация, 5 уровней серого)",
+ "ceiling_wave5": 1600,
+ "balance_before_wave5": 69309.99,
+ "file": "draft-V-B1-4108112d.mp4",
+ "completed_utc": "2026-12-04T18:56Z"
+}

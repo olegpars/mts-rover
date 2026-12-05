@@ -1,0 +1,60 @@
+{
+ "track": "olegpars/HQ#1943",
+ "piece": "logcentr LC2, final frames 0-67",
+ "date": "2026-12-04",
+ "channel": "Dreamina canvas (node via CLI, model Draft + Generate in cabinet)",
+ "projectId": "8936fd7a-66b6-419a-9e1f-925e40016e36",
+ "nodeId": "node_kc81a00004",
+ "staleNodeNotRun": "node_kc81a00003 (CLI save -> service.7 conflict; CLI run earlier refused by permission classifier)",
+ "model": "seedance_2.5_draft",
+ "mode": "m2v",
+ "ratio": "16:9",
+ "resolution": "480p",
+ "duration_s": 4,
+ "submitId": "b23f2198-9a4e-4c9d-a6e6-432cc486b617",
+ "resourceId": "118976a4-cb28-4c2f-89ae-b2af0cd09a0c",
+ "file": "draft-LC2-118976a4.mp4",
+ "sha256": "0e211ef41bec85d538e137b6745920b9265897c4e781c80b57a3efab9cf8a135",
+ "state": "success",
+ "credits": 320,
+ "credit_ceiling": 330,
+ "balance_header_before": 146109,
+ "balance_header_after": 145789,
+ "gen_journal_card": "1796433123207-node_kc81a00004",
+ "refs": {
+  "@video1": {
+   "file": "ref-lineart-G1-chistyi-97k.mp4",
+   "resourceId": "82cd61e0-b10d-41e5-aef4-65c281da6be9"
+  },
+  "@image1": {
+   "file": "ref-vid-obshiy-LC2-nbA-4k.jpg",
+   "source": "Nano Banana A (Gemini, subscription), perekraska/nb/nanobanana-A-full.jpg 2752x1536 -> 3840x2160",
+   "resourceId": "2edd57fa-1c1f-4ea9-b885-e5d40813323f"
+  },
+  "@image2": {
+   "file": "ref-vid-pogruzka-LC2-4k.jpg",
+   "resourceId": "d8f98696-6d3c-465e-9c7d-108db5726b87"
+  },
+  "@image3": {
+   "file": "rover-list.png",
+   "resourceId": "4af0a137-a505-4ba5-9b3b-0a8c5dc199a4"
+  },
+  "@image4": {
+   "file": "kontakt-list-raskadrovka-LC2.jpg",
+   "resourceId": "b62e989e-8ef3-4595-8deb-f2f8f71c33cc"
+  }
+ },
+ "prompt": "prompt-LC2.txt",
+ "sheets": [
+  "list-draft-LC2-vs-etalon.jpg",
+  "rovery-razmer-LC2-vs-final.jpg"
+ ],
+ "spend_task_total": {
+  "LC1": 320,
+  "seedream_perekraska": 270,
+  "LC2": 320,
+  "total": 910,
+  "limit": 3000
+ },
+ "not_run": "1080P / 4K translation of LC2 (needs Oleg's yes)"
+}

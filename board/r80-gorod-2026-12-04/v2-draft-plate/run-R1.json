@@ -1,0 +1,33 @@
+{
+ "model": "bytedance/seedance-2-5",
+ "draft": true,
+ "duration": 4,
+ "aspect_ratio": "16:9",
+ "reference_images": {
+  "image1_scene_last_frame": "https://app-uploads.krea.ai/191ffb5f-df95-43fe-8a69-c158d042bf56/1796398059992-cff16559-5488-4213-9da1-004b241fe930-plate-bez-rovera-5440.jpeg",
+  "image1_src": "r80.../v1-plate/plate-bez-rovera.png -> JPEG q93 5440x3060",
+  "image2_rover_list": "https://app-uploads.krea.ai/191ffb5f-df95-43fe-8a69-c158d042bf56/1796362712831-68a3ca33-9fac-44b2-b5bf-aa3c3855dcf2-rover-list.png",
+  "image2_src": "r79.../v13-draft-kamera/rover-list.png md5 5ad74851"
+ },
+ "draft_name": "draft-R1",
+ "seed": 303,
+ "reference_videos": {
+  "video1_camera_only": "https://app-uploads.krea.ai/191ffb5f-df95-43fe-8a69-c158d042bf56/1796403234180-d1abc920-178c-4a74-93fa-155b2e83a8af-ref-bez-rovera-v2-96k.mp4",
+  "src": "ref-bez-rovera-v2-96k.mp4 (заплатка v2 _work/zaplatka2.py: тон низкочастотно, без осветления, мягкий край 0.18w; без звука)"
+ },
+ "prompt_file": "prompt-R.txt",
+ "preflight_units": 363.98,
+ "preflight_estimated": true,
+ "wave": 3,
+ "ceiling_wave3": 1500,
+ "balance_before_wave3": 74266.65,
+ "job_id": "8dfb59b7-b10f-4ee3-8424-e87035fc25f1",
+ "started_utc": "2026-12-04T16:54Z",
+ "status": "completed",
+ "why": "третья волна: рецепт Q4 (seed 303) на рефе без ореола заплатки v1; в промте строка про чистую полосу без пятен",
+ "file": "draft-R1-8dfb59b7.mp4",
+ "output_spec": "854x480, 97 кадров, 24 fps, со звуком",
+ "charged_units": 366.27,
+ "balance_after_wave3": 72801.57,
+ "charged_wave3_total": 1465.08
+}

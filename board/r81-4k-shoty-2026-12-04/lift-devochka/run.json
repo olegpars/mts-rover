@@ -1,0 +1,88 @@
+{
+ "status": "ГОТОВ 04.12, списано 640",
+ "platform": "Dreamina, CLI dreamina-canvas 1.0.3 + кабинет (модель Draft выставлена в кабинете)",
+ "projectId": "d5167987-18e1-4f65-9fb7-9e04b7d8fbd9",
+ "canvas": "MTS 5G r81 lift-devochka 2026-12-04",
+ "canvasUrl": "https://dreamina.capcut.com/ai-tool/ai-canvas/d5167987-18e1-4f65-9fb7-9e04b7d8fbd9",
+ "nodeId": "node_d1r81a0001",
+ "model": "seedance_2.5_draft (в кабинете: Dreamina Seedance 2.5 Draft)",
+ "mode": "m2v (Omni reference)",
+ "ratio": "16:9",
+ "resolution": "480p",
+ "duration": 8,
+ "count": 1,
+ "prompt": "prompt-LD1.txt (шаблон с метками: prompt-LD1.tmpl.txt), 4609 знаков",
+ "refs": [
+  {
+   "tag": "@video1",
+   "role": "лайн-арт, только движение и тайминг",
+   "file": "ref-lineart-150-335.mp4",
+   "resourceId": "04ef10ca-56a1-49ed-9286-3f8c2b46a646"
+  },
+  {
+   "tag": "@image1",
+   "role": "контактный лист, порядок событий",
+   "file": "kontakt-list-150-335.jpg",
+   "resourceId": "999e9770-1854-49c5-b98e-27e3abf72f42"
+  },
+  {
+   "tag": "@image2",
+   "role": "девочка + закрытая коробка",
+   "file": "refy/img2-devochka-korobka-zakryta-1080.png",
+   "resourceId": "1dc3519d-cfbf-4db5-bd78-8111c31b3e6d"
+  },
+  {
+   "tag": "@image3",
+   "role": "открытая коробка, лицо",
+   "file": "refy/img3-devochka-korobka-otkryta-4k.jpg",
+   "resourceId": "cf130554-82b7-44ad-bd8f-e6435bd8669b"
+  },
+  {
+   "tag": "@image4",
+   "role": "ниша закрыта, надпись",
+   "file": "refy/img4-nisha-nadpis-4k.jpg",
+   "resourceId": "cadf07b1-04a4-4687-8061-3637fd7cc092"
+  },
+  {
+   "tag": "@image5",
+   "role": "ниша открыта, пьедестал",
+   "file": "refy/img5-nisha-otkryta-4k.jpg",
+   "resourceId": "cfb908ac-c204-437d-89d0-cc7c5fa12df9"
+  }
+ ],
+ "quote": {
+  "seedance_2.5_480p_obychnaya": 672,
+  "seedance_2.5_draft_480p": 640,
+  "forma_kabineta_draft": "640 (зачёркнуто 816)",
+  "cli_quote_draft": 640
+ },
+ "budget": "лимит задачи 3000, потолок шага 600; списано 0",
+ "balance_cabinet_before": 155131,
+ "submitId": "d460bcc7-5e97-4683-ba34-b6e44fce7159",
+ "resourceId_draft": "37b5f6bb-d611-4609-bd64-9a15763f755d",
+ "gen_journal_card": "1796428143958-node_d1r81a0001",
+ "file": "draft-LD1-37b5f6bb.mp4",
+ "sha256": "5ed0814c9882ba26079d47c1b2259f91eeab5c75323abad2a315fdabc7f0bba3",
+ "full_quality_price": {
+  "1080P": 4368,
+  "4K": 7792,
+  "4K_bez_skidki": 11088,
+  "720P": "недоступно"
+ },
+ "draft_expires": "2026-12-18 21:00 (по кабинету)",
+ "balance_after": 154171,
+ "full_quality_4k": {
+  "soglasie": "Олег 04.12: «Да, в 4K»",
+  "price": 7792,
+  "nodeId": "node_jgryha3beq",
+  "resourceId": "105ed0a8-402a-4d45-ae0b-858c03ef7ad0",
+  "submitId": "df8722cc-764d-4761-9bce-9824805e467a",
+  "gen_journal_card": "1796430846433-node_d1r81a0001",
+  "balance_before": 153901,
+  "balance_after": 146109,
+  "status": "success",
+  "file": "LD1-4k-105ed0a8.mp4",
+  "sha256": "f54e34c0d1ae51fbaaabe335d11fdcc7bbe68b3f722f182c0ac2ab2840559205",
+  "probe": "3840x2160 h264 193 kadra 8.017s avg 24.07 fps, aac"
+ }
+}

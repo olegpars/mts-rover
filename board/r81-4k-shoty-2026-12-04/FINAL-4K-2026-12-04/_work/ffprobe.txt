@@ -1,0 +1,12 @@
+== МТС 5G - 14 с 4K - без надписи.mp4
+stream|index=0|codec_name=hevc|profile=Main|codec_tag_string=hvc1|width=3840|height=2160|pix_fmt=yuv420p|color_range=tv|r_frame_rate=24/1|duration=14.000000|bit_rate=11475100|nb_frames=336
+stream|index=1|codec_name=aac|profile=LC|codec_tag_string=mp4a|sample_rate=48000|channels=2|r_frame_rate=0/0|duration=14.000000|bit_rate=249900|nb_frames=658
+format|duration=14.000000|size=20533369|bit_rate=11733353
+== МТС 5G - 14 с 4K - с надписью.mp4
+stream|index=0|codec_name=hevc|profile=Main|codec_tag_string=hvc1|width=3840|height=2160|pix_fmt=yuv420p|color_range=tv|r_frame_rate=24/1|duration=14.000000|bit_rate=10624446|nb_frames=336
+stream|index=1|codec_name=aac|profile=LC|codec_tag_string=mp4a|sample_rate=48000|channels=2|r_frame_rate=0/0|duration=14.000000|bit_rate=249900|nb_frames=658
+format|duration=14.000000|size=19044686|bit_rate=10882677
+== МТС 5G - 15 с 4K - с рукой и надписью.mp4
+stream|index=0|codec_name=hevc|profile=Main|codec_tag_string=hvc1|width=3840|height=2160|pix_fmt=yuv420p|color_range=tv|r_frame_rate=24/1|duration=15.000000|bit_rate=18696594|nb_frames=360
+stream|index=1|codec_name=aac|profile=LC|codec_tag_string=mp4a|sample_rate=48000|channels=2|r_frame_rate=0/0|duration=15.000000|bit_rate=180959|nb_frames=705
+format|duration=15.000000|size=35410177|bit_rate=18885427

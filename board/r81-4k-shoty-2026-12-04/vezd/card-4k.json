@@ -1,0 +1,25 @@
+{
+ "platform": "dreamina-web",
+ "project": "MTS 5G r81 4K shoty",
+ "title": "r81 vezd: драфт sd1-glow (effectItemId 7714869981778922773) -> Generate in full quality 4K",
+ "model": "Dreamina Seedance 2.5 (full quality из драфта Seedance 2.5 Draft)",
+ "mode": "Ассеты -> карточка драфта -> Generate in full quality -> Resolution 4K -> Apply 2772",
+ "aspect": "16:9",
+ "duration": 4,
+ "resolution": "4K",
+ "price": 2772,
+ "prompt": "A 4-second photoreal live-action shot of a New Year commercial, 16:9, one continuous take. @image1 (the street shot) is the LAST frame of the video: the rover drives up the lane to the house and stops exactly in this position in the final frame. Keep the place, the framing and the light of @image1. @image2 is the character sheet of the rover: the rover looks exactly like on @image2. Place: a winter dusk street at a curved cream stone building, a low arched tunnel entrance on the left, the dark rover lane with a thin warm line in the paving leading to the arch, four people on the wide path on the right, birch trees, snowy bushes. The rover: exactly the rover of @image2, at the size and position of @image1 - a small knee-high delivery robot, clearly longer than tall, never taller than in @image1. A compact rounded champagne-metallic body with a satin finish, a domed closed lid with a hinge bar at the back, short horizontal grooves along the side, thin red marker strips on the wheel arches, four chunky black off-road tyres with champagne hub discs. Its BACK is a vertical flat panel with one short black slot; its FRONT is a vertical black visor band - no sloped or wedge nose. It always drives visor first, so the camera sees its back and right side the whole time. The glowing side panel: the large rounded rectangular panel on the side of the body, below the grooves, is made of frosted matte glass and lets a soft, even warm light through from inside, like on @image2. It glows from the very first frame and stays the same, steady and even, the whole time the rover drives and when it stops. It is a light inside the body, not a reflection and not a highlight from the street lights; it never flickers, never appears or grows only at the end. The light stays inside the panel: no light spill onto the wall, the lane or the ground, no halo, no bloom. 0.0-2.8 s: the rover comes along the lane from closer to the camera, driving toward the house and the tunnel entrance, away from the camera, at a calm steady pace, wheels turning. 2.8-4.0 s: it slows down smoothly and stops at the tunnel mouth; the last frame of the video is @image1. Throughout: the rover keeps the same shape, size and color; it changes size only by natural perspective; it never stretches, never grows taller, never reverses, never turns around, never enters the tunnel. The lid stays closed. The people, each walking in one fixed direction for the whole shot and ending exactly where they are in @image1: (1) the elderly couple in the middle of the path - a blonde woman in a long camel coat and a man in a long dark-brown coat and flat cap - walk side by side TOWARD the camera, faces and fronts to the camera; (2) the young woman on the right in a long cream puffer jacket with a hood and a brown shoulder bag walks AWAY from the camera, down the path toward the trees, her back and hood to the camera, the back of her head visible; (3) the man far away on the left of the path in a dark navy coat walks slowly TOWARD the camera, front to the camera. Everyone walks forward the way they face: the chest and the toes point in the direction of travel, a natural gait, true human scale. No one walks backwards, no one turns around, no one changes direction. People never step onto the rover lane. Camera: almost static at the same height as in @image1; no cut, no zoom. Style: grounded realism, photographed on a cinema camera, matte real materials, natural winter dusk light, fine film grain, natural motion blur. Must not: apart from the soft inner light of the frosted side panel, no other light from the rover, no light coming out of the lid, no red glow or light spill onto the wall or the ground, no added glow or halo, no neon, no second rover, no falling snow, no people vanishing or appearing from nowhere. No on-screen text, labels, stickers or signs.",
+ "refs": [
+  {
+   "role": "@image1 - последний кадр: стилл sd-vezd3-nb-1, выбран Олегом",
+   "file": "D:/AI_main/Artifacts/mts-rover/site/board/r77-stills-2026-12-02/video/vezd-last-sd-vezd3-nb-1.jpg"
+  },
+  {
+   "role": "@image2 - лист ровера rover-gpt-7-RB: как выглядит ровер, светящаяся боковина",
+   "file": "D:/AI_main/Artifacts/mts-rover/site/board/r33-listy-2026-11-25/out/rover-gpt-7-RB.png"
+  }
+ ],
+ "status": "Олег 04.12: «делаем» (въезд в родной 4K из драфта); бюджет media_credit_budget до 3000 без отдельного да; форма прочитана из DOM: 720P disabled, 1080P, 4K checked, 2772 Apply",
+ "screenshot": "D:/AI_main/Artifacts/mts-rover/site/board/r81-4k-shoty-2026-12-04/vezd/forma-4k-2772.png",
+ "source_draft": "r77-stills-2026-12-02/video/vezd3-sd1-glow-draft-480p.mp4 (1757554 байт, совпал с карточкой побайтно)"
+}

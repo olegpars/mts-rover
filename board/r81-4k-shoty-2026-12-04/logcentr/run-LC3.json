@@ -1,0 +1,83 @@
+{
+ "track": "olegpars/HQ#1943",
+ "piece": "logcentr LC3, final frames 0-67",
+ "date": "2026-12-04",
+ "channel": "Dreamina canvas (node via CLI, model Draft + Generate in cabinet)",
+ "projectId": "8936fd7a-66b6-419a-9e1f-925e40016e36",
+ "nodeId": "node_kc81a00005",
+ "model": "seedance_2.5_draft",
+ "mode": "m2v",
+ "ratio": "16:9",
+ "resolution": "480p",
+ "duration_s": 4,
+ "submitId": "3b47c826-0134-4419-88a2-5e8dceaad06f",
+ "resourceId": "4727c075-e2d1-4c6e-ac72-555fdde24f50",
+ "file": "draft-LC3-4727c075.mp4",
+ "sha256": "173a31594a68301af0d39bb1dbe18d48806425a3296614706d9a8c4bb565a6b3",
+ "state": "success",
+ "credits": 320,
+ "credit_ceiling": 330,
+ "balance_header_before": 145789,
+ "balance_header_after": "not read (expected 145469)",
+ "gen_journal_card": "1796436685860-node_kc81a00005",
+ "refs": {
+  "@video1": {
+   "file": "ref-lineart-G1-chistyi-97k.mp4",
+   "resourceId": "82cd61e0-b10d-41e5-aef4-65c281da6be9"
+  },
+  "@image1": {
+   "file": "ref-vid-obshiy-LC3-4k.jpg",
+   "source": "stills/still-plan1-B.jpg (rover leftover near arm removed)",
+   "resourceId": "f274ee8d-efe8-4f49-a7ee-43fe32a7f1ce"
+  },
+  "@image2": {
+   "file": "ref-vid-pogruzka-LC3-4k.jpg",
+   "source": "stills/still-plan2-A-shampan.jpg (far rover back per sheet)",
+   "resourceId": "f4ff275d-ec62-47aa-82cc-76c1bfd79dbd"
+  },
+  "@image3": {
+   "file": "rover-list.png",
+   "resourceId": "4af0a137-a505-4ba5-9b3b-0a8c5dc199a4"
+  },
+  "@image4": {
+   "file": "kontakt-list-raskadrovka-LC2.jpg",
+   "resourceId": "b62e989e-8ef3-4595-8deb-f2f8f71c33cc"
+  }
+ },
+ "prompt": "prompt-LC3.txt",
+ "sheets": [
+  "list-draft-LC3-vs-LC2-vs-etalon.jpg",
+  "list-LC3-zony-pravok.jpg",
+  "list-LC3-plan1-mesto.jpg"
+ ],
+ "spend_task_total": {
+  "LC1": 320,
+  "seedream_perekraska": 270,
+  "LC2": 320,
+  "LC3": 320,
+  "LC4": 320,
+  "LC3_4K": 3896,
+  "total": 5446,
+  "limit_media_budget": 3000,
+  "note": "4K over budget, approved separately by Oleg"
+ },
+ "not_run": null,
+ "decision": "Oleg 2026-12-04: chosen (LC4 rejected)",
+ "full_quality_4k": {
+  "approved": "Oleg 2026-12-04 'да, переводи LC3 в 4К' (price 3896 named before)",
+  "nodeId": "node_tkcps12fj8",
+  "submitId": "fb98b897-92ec-4436-b30f-2ba9ec5683d4",
+  "resourceId": "7bfc8d7b-2e12-435c-8cee-0068381be5cf",
+  "file": "LC3-4k-7bfc8d7b.mp4",
+  "sha256": "3b5232ed534781fd63a6609cdeeac873140db94f67ecb3fd755faf5567e66196",
+  "size": "3840x2160, 97 frames, 4.017 s",
+  "credits": 3896,
+  "balance_header_before": 140199,
+  "gen_journal_card": "1796438524230-node_kc81a00005",
+  "sheets": [
+   "list-LC3-draft-vs-4k.jpg",
+   "list-LC3-4k-zony.jpg"
+  ],
+  "verdict": "same take as draft frame-for-frame; plan1 leftover gone, plan2 far rover back per sheet"
+ }
+}

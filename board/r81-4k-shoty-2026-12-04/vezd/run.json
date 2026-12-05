@@ -1,0 +1,29 @@
+{
+ "shot": "въезд ровера к тоннелю (финал v8, кадры 106-149 = кадры 0-43 шота)",
+ "date": "2026-12-04",
+ "channel": "Dreamina web, Ассеты (Assets -> Generations -> Videos) -> карточка драфта -> Generate in full quality",
+ "draft": {
+  "effectItemId": "7714869981778922773",
+  "uniqueKey": "b7ab3c8e-760c-41f4-b4d1-5702a00d7bdf",
+  "created": "2026-12-02",
+  "model": "Dreamina Seedance 2.5 Draft, Omni reference, 16:9, 480P, 4 s, 160",
+  "local_file": "r77-stills-2026-12-02/video/vezd3-sd1-glow-draft-480p.mp4",
+  "match": "файл драфта из кабинета 1 757 554 байт = локальный файл побайтно по размеру; промт с 'frosted matte glass' (единственный такой 480P за 02.12)",
+  "stored_until": "Dec 16, 21:37 (по окну Resolution)"
+ },
+ "form_read_from_dom": "Resolution: 720P (disabled) | 1080P | 4K (checked) | 2772 Apply; 1080P = 1092 (видно при открытии)",
+ "result": {
+  "effectItemId": "7715599029391985926",
+  "uniqueKey": "f8124d5d-c3ea-4279-b320-35a6774c8689",
+  "card_label": "Dreamina Seedance 2.5 Draft, 4s, 16:9, 4K",
+  "file": "vezd3-sd1-glow-4k-7715599029391985926.mp4",
+  "md5": "8863a6e8f3c95bdec1b3123180e9bfb4",
+  "ffprobe": "H.264 yuv420p10le 3840x2160, контейнер 60 к/с, 97 кадров (как 1080p), 4,017 с, ~40,2 Мбит/с; AAC 3,97 с"
+ },
+ "price": 2772,
+ "balance_before": 157903,
+ "balance_after": 155131,
+ "launches": 1,
+ "gen_journal_card": "1796427926060-dreamina-web (card-4k.json)",
+ "acceptance": "см. README.md"
+}

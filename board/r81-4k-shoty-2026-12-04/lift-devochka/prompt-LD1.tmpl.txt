@@ -1,0 +1,30 @@
+An 8-second photoreal live-action piece of a New Year commercial, 16:9, made of TWO shots with ONE hard cut at 2.3 s. Realtime speed.
+
+References and their only roles:
+- @video1 is a simplified white-line drawing on black, made from an earlier take of these same two shots. Take from @video1 ONLY the motion and the timing: the camera moves, where the girl is and what she does, where the doors, the pedestal, the box and the lid are and how they move, and the moment of the cut. Copy nothing of its look. The picture is fully photoreal and in colour. NO REFERENCE LEFTOVERS: no white outlines, no black background, no drawn edges, no line-art look anywhere.
+- @image1 is a storyboard contact sheet of 12 numbered frames with captions: use it ONLY for the order of events and their timing. Never show the grid, the white caption bands, the numbers or the English captions in the video.
+- @image2 is the girl and the closed gift box: her face, long light hair, cream knit sweater, small gold earring, and the cream box with the wide gold ribbon and gold bow.
+- @image3 is the open box in shot 2: matte red crinkle paper straw inside, the gift flat under it, and the same girl's face and the room.
+- @image4 is the lift niche in shot 1 before it opens: frosted glass double doors in a curved stone wall, warm light inside, the box on a round pedestal behind the glass, and the white text on the glass.
+- @image5 is the same niche after the doors opened: the gold brushed-metal round pedestal with a glowing ring, the box on top.
+
+SHOT 1 (0.0-2.3 s), the lift niche, medium-wide, eye level, as @image4 and @video1:
+0.0-0.6 s: the frosted doors are closed; on the glass glows the white text "ВАМ ДОСТАВКА" in two lines, exactly these Cyrillic letters: ВАМ on the first line, ДОСТАВКА on the second. Behind the glass the box stands on the pedestal in warm light. The girl runs in from the left edge toward the niche.
+0.6-0.85 s: the text "ВАМ ДОСТАВКА" fades out completely while the doors stay closed.
+0.85-1.0 s: no text on the glass, the doors are still closed for a moment.
+1.0-1.6 s: only now the two frosted doors slide apart from the centre; behind them the gold pedestal and the box from @image5. The text is gone before the doors move and never comes back.
+1.6-2.3 s: the girl, seen from behind and from the side, reaches in with both hands and lifts the box off the pedestal.
+
+HARD CUT at 2.3 s.
+
+SHOT 2 (2.3-8.0 s), the living room, close-up of the girl from the chest up, as @image2, @image3 and @video1:
+2.3-3.0 s: she holds the box at chest height; the lid with the gold bow lifts off the box and flies up and out of the frame to the right.
+3.0-4.4 s: the open box as in @image3: a thin low layer of matte red crinkle paper straw, nothing sticks up above the rim. She looks down into the box and smiles softly.
+4.4-6.5 s: the camera cranes up smoothly and tilts up, leaving her below; she sinks out of the bottom of the frame.
+6.5-8.0 s: the camera keeps rising slowly past the top of the Christmas tree to the tall window with the snowy city and the soft winter sky, still moving on the last frame.
+
+The girl is the same in both shots, exactly as @image2: same face, same long light hair, same small gold earring, cream knit clothes. Natural hands: five fingers, fingers hold the box from below and from the sides. The box is an ordinary matte cardboard box: no glow inside, nothing lights her face from below.
+
+Style: grounded realism, cinema camera, soft warm evening interior light in shot 1, soft winter daylight in shot 2, fine film grain.
+
+Must not: any text other than "ВАМ ДОСТАВКА" in shot 1, the text still visible while the doors open, the text coming back, English captions, numbers, a grid or white bands from the storyboard, white lines or line-art look from @video1, a second girl, the girl looking at the camera, extra fingers, a glowing box, a gift sticking out of the box, a light switch or new objects on the wall, the camera returning to her, more than one cut, a cut at another moment.

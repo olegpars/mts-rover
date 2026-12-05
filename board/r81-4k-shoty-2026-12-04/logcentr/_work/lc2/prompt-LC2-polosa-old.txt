@@ -1,0 +1,17 @@
+A 4-second photoreal live-action shot of a New Year commercial, 16:9, two shots with one hard cut at 2.0 s.
+
+Reference roles:
+@video1 is a white-line drawing on black, made from an earlier take of this same scene. Take from @video1 ONLY the motion: the camera move in each shot, the timing of the hard cut, and the place, size and movement of every object - the rovers in the aisles, the robot arms, the boxes on the rollers, the gift, the roof of the hero rover. Keep every object exactly the size it has in @video1. The picture itself is fully photoreal, in colour and light exactly like @image1 and @image2. NO REFERENCE LEFTOVERS: no white outlines, no black areas, no drawn edges.
+@image1 is the look of shot 1 (the hall from above). @image2 is the look of shot 2 (the loading at floor level). Keep every detail of them.
+@image3 is the hero rover model sheet: a knee-high rounded capsule in pale pink-champagne matte brushed metal, a black band with two slim red light strips at the back, four dark tyres. Never copy the grey background or the layout of @image3.
+@image4 is a storyboard: it shows ONLY the order of events. Never draw its grid, frames, numbers, captions or text.
+
+00.0-02.0, shot 1: the high wide view over the bright white logistics hall from @image1. The camera glides forward and slowly descends along the long roller conveyors exactly as in @video1, one smooth even move. Tall grey racks full of white boxes, white robot arms along the conveyors, cardboard boxes riding the rollers. The hero rover from @image3, pale pink-champagne, waits on the right at the end of the main conveyor with its roof open. The other delivery rovers drive in the aisles between the conveyors exactly along the paths and at exactly the sizes in @video1; they are painted white matte with one thin dark stripe, as in @image1, with closed rounded roofs and red rear lights. Only the hero rover is champagne.
+02.0: hard cut.
+02.0-04.0, shot 2: the low camera at floor level from @image2, sliding slowly as in @video1. A tray of glass and gold Christmas ornaments close in the foreground on the left, out of focus; the ornaments lie still. The hero rover seen from behind with its roof open; the white robot arm lowers the cream wrapped gift with the golden ribbon into the compartment, lets go only when it rests on the bottom and moves away; the metal roof closes; the two red rear light strips light up. The background stays exactly as in @image2 and @video1.
+
+Physics: real weight, tyres grip and roll, no sliding; the gift is a rigid box of one size; boxes never merge.
+
+Style: grounded realism, cinema camera, natural soft daylight from the windows, fine film grain, realtime speed. No on-screen text, labels, logos or signs.
+
+Must not: white lines or black areas from @video1, a grid or captions from @image4, a grey studio background, rovers bigger or smaller than in @video1, blurry halos around rovers, a champagne rover in the aisles, a flying ornament, a smaller gift, a second cut, zoom, glossy CGI look, plastic sheen, mirror chrome.

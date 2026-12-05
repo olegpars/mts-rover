@@ -1,0 +1,238 @@
+{
+  "title": "МТС 5G, шот города с ровером: драфты 480p",
+  "batches": [
+    {
+      "round": "Раунд 1",
+      "title": "P: исходный шот как реф камеры",
+      "note": "реф - исходный шот целиком, промт P (ровер растёт до пары)",
+      "items": [
+        {
+          "file": "draft-P1-3c9adf4f.mp4",
+          "poster": "lite/draft-P1-3c9adf4f.jpg",
+          "code": "P1",
+          "note": "seed 101; серая плита сверху в начале"
+        },
+        {
+          "file": "draft-P2-d9dc26f0.mp4",
+          "poster": "lite/draft-P2-d9dc26f0.jpg",
+          "code": "P2",
+          "note": "seed 202"
+        }
+      ]
+    },
+    {
+      "round": "Раунд 1",
+      "title": "Q: реф без ровера v1",
+      "note": "старый ровер стёрт заплаткой v1, промт Q / Q-v2",
+      "items": [
+        {
+          "file": "draft-Q1-c9883885.mp4",
+          "poster": "lite/draft-Q1-c9883885.jpg",
+          "code": "Q1",
+          "note": "промт Q, seed 101"
+        },
+        {
+          "file": "draft-Q2-64d75b3f.mp4",
+          "poster": "lite/draft-Q2-64d75b3f.jpg",
+          "code": "Q2",
+          "note": "промт Q, seed 202"
+        },
+        {
+          "file": "draft-Q3-6b6b5edb.mp4",
+          "poster": "lite/draft-Q3-6b6b5edb.jpg",
+          "code": "Q3",
+          "note": "промт Q-v2, seed 101"
+        },
+        {
+          "file": "draft-Q4-c1b51f9a.mp4",
+          "poster": "lite/draft-Q4-c1b51f9a.jpg",
+          "code": "Q4",
+          "note": "промт Q-v2, seed 303; размер одобрен Олегом, светлое пятно у ровера"
+        }
+      ]
+    },
+    {
+      "round": "Раунд 2",
+      "title": "R: реф без ровера v2 (без пятна)",
+      "note": "заплатка v2 без осветления асфальта, промт R",
+      "items": [
+        {
+          "file": "draft-R1-8dfb59b7.mp4",
+          "poster": "lite/draft-R1-8dfb59b7.jpg",
+          "code": "R1",
+          "note": "seed 303; пятна нет, ровер 1,1-1,2 от Q4, серая плита сверху в кадрах 0-48",
+          "prev": "draft-Q4-c1b51f9a.mp4"
+        },
+        {
+          "file": "draft-R2-43106798.mp4",
+          "poster": "lite/draft-R2-43106798.jpg",
+          "code": "R2",
+          "note": "реф v2 с размытием, seed 303; кадр мыльный, ровер крупный"
+        },
+        {
+          "file": "draft-R3-9568e153.mp4",
+          "poster": "lite/draft-R3-9568e153.jpg",
+          "code": "R3",
+          "note": "seed 404; без пятна, ровер ~1,4 от Q4, к 90 вровень с парой"
+        },
+        {
+          "file": "draft-R4-38dc00ad.mp4",
+          "poster": "lite/draft-R4-38dc00ad.jpg",
+          "code": "R4",
+          "note": "seed 505; ровер обгоняет пару, плита сверху"
+        }
+      ]
+    },
+    {
+      "round": "Раунд 3",
+      "title": "S: реф v4 (заплатка только по асфальту полосы)",
+      "note": "кусты и линии не тронуты; ровер в рефе стёрт - полоса пустая",
+      "items": [
+        {
+          "file": "draft-S1-d69b23d9.mp4",
+          "poster": "lite/draft-S1-d69b23d9.jpg",
+          "code": "S1",
+          "note": "промт S (размер числом), seed 303; ровер крупнее Q4 в 1,2-1,6 раза, к 90 вровень с парой",
+          "prev": "draft-R1-8dfb59b7.mp4"
+        },
+        {
+          "file": "draft-S2-23cd8be5.mp4",
+          "poster": "lite/draft-S2-23cd8be5.jpg",
+          "code": "S2",
+          "note": "контроль: промт Q-v2, seed 303; ровер так же крупный - виноват пустой реф"
+        }
+      ]
+    },
+    {
+      "title": "T: реф с болванкой (новый ровер поверх старого)",
+      "note": "спрайт вида спереди с листа закрывает старого ровера, асфальт не тронут; промт T по логике P",
+      "items": [
+        {
+          "file": "draft-T1-6ef08c72.mp4",
+          "poster": "lite/draft-T1-6ef08c72.jpg",
+          "code": "T1",
+          "note": "seed 303; ровер мелкий, далеко за парой (0,74-0,83 от Q4), визор виден, пятна нет, кусты чистые",
+          "prev": "draft-S1-d69b23d9.mp4"
+        },
+        {
+          "file": "draft-T2-3546e7fa.mp4",
+          "poster": "lite/draft-T2-3546e7fa.jpg",
+          "code": "T2",
+          "note": "seed 404; почти как T1: ровер 0,74-0,83 от Q4, пятна нет, кусты чистые"
+        }
+      ]
+    },
+    {
+      "round": "Раунд 4",
+      "title": "U: start2-sd-1 последним кадром, без видео-рефа",
+      "note": "@image1 = start2-sd-1 (последний кадр), камера словами; приходят в start2",
+      "items": [
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-U1-920954a6.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-U1-920954a6.jpg",
+          "code": "U1",
+          "note": "seed 303; камера стартует круто вниз; ровер в середине крупнее финала (~50 px на 53), к концу ~40",
+          "prev": "draft-T1-6ef08c72.mp4"
+        },
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-U2-666820c0.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-U2-666820c0.jpg",
+          "code": "U2",
+          "note": "seed 404; камера близко к исходнику, ровер ~30/33/40 px (Q4 29/35/43), приходит в start2; лучший"
+        }
+      ]
+    },
+    {
+      "title": "V: видео-реф лайн-арт / блокинг + start2-sd-1",
+      "note": "реф без вида исходника: только камера и движение; ровер в рефе - чистая капсула",
+      "items": [
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-V-L1-b4a166d7.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-V-L1-b4a166d7.jpg",
+          "code": "V-L1",
+          "note": "лайн-арт, seed 303; камера как исходник, ровер ~0,83 от Q4; линий в кадре нет; конец - кадр исходника, не start2",
+          "prev": "draft-T1-6ef08c72.mp4"
+        },
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-V-B1-4108112d.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-V-B1-4108112d.jpg",
+          "code": "V-B1",
+          "note": "блокинг, seed 303; почти как V-L1; серого в кадре нет; конец - кадр исходника, не start2"
+        }
+      ]
+    },
+    {
+      "round": "Раунд 5",
+      "title": "U2 в 1080p и W1 (start2 в середине, ровер быстрее)",
+      "note": "U2-1080 - перевод драфта U2; W1 - копия U2 с start2 кадром середины",
+      "items": [
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v4-1080/U2-1080-dec30b59.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v4-1080/lite/U2-1080-dec30b59.jpg",
+          "code": "U2-1080",
+          "note": "перевод U2 в 1080p, job dec30b59, запуск из головной сессии",
+          "prev": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-U2-666820c0.mp4"
+        },
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-W1-3f60667d.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-W1-3f60667d.jpg",
+          "code": "W1",
+          "note": "seed 404; почти копия U2: путь ровера тот же (~130 px), start2 по-прежнему в конце, не в середине",
+          "prev": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-U2-666820c0.mp4"
+        }
+      ]
+    },
+    {
+      "title": "X: лайн-арт с быстрой капсулой ровера",
+      "note": "копия V-L1; в рефе старый ровер стёрт, капсула идёт быстрее и к кадру 48 у пары",
+      "items": [
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-X1-77382cec.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-X1-77382cec.jpg",
+          "code": "X1",
+          "note": "seed 303; ровер быстрее (путь 161 px против 131 у U2), но к концу крупный (75 px) и виден без визора; ВТОРОЙ ровер сзади по старой траектории",
+          "prev": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-V-L1-b4a166d7.mp4"
+        }
+      ]
+    },
+    {
+      "title": "X2: один ровер едет к камере, старый стёрт линиями кустов",
+      "note": "копия X1 с новым рефом fast2 и промтом X2 (@image1 - конец ролика)",
+      "items": [
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-X2-71cf29cc.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-X2-71cf29cc.jpg",
+          "code": "X2",
+          "note": "seed 303; ровер один, едет издалека к камере, путь ~283 px (U2 131, X1 161); к концу крупный (~62 px против 40 у start2); визор не читается; конец - кадр рефа, не start2",
+          "prev": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-X1-77382cec.mp4"
+        }
+      ]
+    },
+    {
+      "title": "X3: как X2, ровер медленнее спорткара",
+      "note": "тот же способ и seed, капсула в рефе 0,7 скорости спорткара, конец позади пары",
+      "items": [
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-X3-c89141ee.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/lite/draft-X3-c89141ee.jpg",
+          "code": "X3",
+          "note": "seed 303; ровер один, 0,64 скорости спорткара по земле, путь ~143 px, к концу 42 px (start2 40), позади пары; визор не читается; конец - кадр рефа",
+          "prev": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-X2-71cf29cc.mp4"
+        }
+      ]
+    },
+    {
+      "title": "X4: как X3, стоящая пара у здания стёрта со стилла",
+      "note": "@image1 = start2 без пары (Seedream); промт, реф и seed как у X3",
+      "items": [
+        {
+          "file": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v6-bez-pary/draft-X4-f7e2f178.mp4",
+          "poster": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v6-bez-pary/lite/draft-X4-f7e2f178.jpg",
+          "code": "X4",
+          "note": "seed 303; на месте пары тротуар, призрака нет в k85-96, пара не появляется; ровер один, как в X3",
+          "prev": "D:/AI_main/Artifacts/mts-rover/site/board/r80-gorod-2026-12-04/v5-posledniy-kadr-lineart/draft-X3-c89141ee.mp4"
+        }
+      ]
+    }
+  ]
+}

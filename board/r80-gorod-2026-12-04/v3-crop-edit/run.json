@@ -1,0 +1,32 @@
+{
+ "model": "bytedance/seedance-2-5",
+ "draft": true,
+ "seed_take1": 101,
+ "seed_take2": 202,
+ "reference_videos": [
+  "krop-vhod-108k.mp4 (crop=480:640:912:300 из v6-rover/vhod-gorod-1080-96k.mp4 + 12 кадров повтора последнего)"
+ ],
+ "reference_images": [
+  "r79.../v13-draft-kamera/rover-list.png (md5 5ad74851 = rover-gpt-7-RB.png)"
+ ],
+ "prompt_file": "prompt.txt",
+ "preflight_units_each": 432.22,
+ "preflight_estimated": true,
+ "balance_before": 77246.63,
+ "ceiling": 1100,
+ "jobs": {
+  "take1": "c8239de0-3a1f-4aaf-8282-371ffdf2e98b",
+  "take2": "acd25582-9cd4-4b2f-8ea3-d2f8539ed64a"
+ },
+ "started_utc": "2026-12-04T15:06:08Z",
+ "completed_utc": "2026-12-04T15:07:19Z",
+ "output": {
+  "take1": "edit-1-c8239de0.mp4",
+  "take2": "edit-2-acd25582.mp4"
+ },
+ "output_spec": "562x748, 105 кадров, 24 fps",
+ "balance_after": 76464.27,
+ "charged_total_by_balance": 782.36,
+ "preflight_1080_from_draft": 2106,
+ "verdict": "оба дубля - брак по мерцанию (унаследовано от исходника); дубль 1 крупнее нужного; в 1080 не переводить"
+}

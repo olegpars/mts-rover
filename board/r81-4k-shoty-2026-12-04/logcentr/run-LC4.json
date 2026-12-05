@@ -1,0 +1,63 @@
+{
+ "track": "olegpars/HQ#1943",
+ "piece": "logcentr LC4, final frames 0-67",
+ "date": "2026-12-04",
+ "channel": "Dreamina canvas (node via CLI, model Draft + Generate in cabinet)",
+ "projectId": "8936fd7a-66b6-419a-9e1f-925e40016e36",
+ "nodeId": "node_kc81a00006",
+ "model": "seedance_2.5_draft",
+ "mode": "m2v",
+ "ratio": "16:9",
+ "resolution": "480p",
+ "duration_s": 4,
+ "submitId": "f8e31a42-bb6e-4736-9dd9-e402d7c9f7bf",
+ "resourceId": "43e23001-cfbf-4869-b67b-a8c3f94af2ff",
+ "file": "draft-LC4-43e23001.mp4",
+ "sha256": "b5caed15ec56b5f2650fccd0ac16c030916b94ee6beeafb82e50a71ee159dd59",
+ "state": "success",
+ "credits": 320,
+ "credit_ceiling": 330,
+ "balance_header_before": 142994,
+ "balance_header_after": "not read",
+ "gen_journal_card": "1796438080161-node_kc81a00006",
+ "refs": {
+  "@video1": {
+   "file": "ref-lineart-G1-chistyi-97k.mp4",
+   "resourceId": "82cd61e0-b10d-41e5-aef4-65c281da6be9"
+  },
+  "@image1": {
+   "file": "ref-vid-obshiy-LC3-4k.jpg",
+   "source": "stills/still-plan1-B.jpg (rover leftover near arm removed)",
+   "resourceId": "f274ee8d-efe8-4f49-a7ee-43fe32a7f1ce"
+  },
+  "@image2": {
+   "file": "ref-vid-pogruzka-LC4-4k.jpg",
+   "source": "stills/still-plan2-D-shampan-krupnee20.jpg",
+   "resourceId": "fcbbadec-edeb-45be-9e12-9be7c8dac5d4"
+  },
+  "@image3": {
+   "file": "rover-list.png",
+   "resourceId": "4af0a137-a505-4ba5-9b3b-0a8c5dc199a4"
+  },
+  "@image4": {
+   "file": "kontakt-list-raskadrovka-LC2.jpg",
+   "resourceId": "b62e989e-8ef3-4595-8deb-f2f8f71c33cc"
+  }
+ },
+ "prompt": "prompt-LC4.txt (= prompt-LC3.txt)",
+ "sheets": [
+  "list-draft-LC4-vs-LC2-vs-etalon.jpg",
+  "list-LC4-zony-pravok.jpg"
+ ],
+ "spend_task_total": {
+  "LC1": 320,
+  "seedream_perekraska": 270,
+  "LC2": 320,
+  "LC3": 320,
+  "LC4": 320,
+  "total": 1550,
+  "limit": 3000
+ },
+ "not_run": "1080P / 4K translation of LC3 (needs Oleg's yes)",
+ "verdict": "brak plan 2: far rover not bigger and lost its lid (follows @video1 lineart size/shape); plan 1 ok"
+}

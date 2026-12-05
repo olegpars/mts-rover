@@ -1,0 +1,9 @@
+Edit @Video1: replace ONLY the single small rover that drives in the dark lane with the two warm glowing lines, between the row of snowy hedges on the left and the stone pavement where the couple walks. It starts small near the top of the frame and drives toward the camera, down and slightly to the left, along that lane. Nothing else is replaced.
+
+Replace it with the exact rover from @image1: a knee-high rounded capsule in champagne brushed metal on four dark chunky tyres; its FRONT is the black visor band with two slim red light strips, and that front faces the camera the whole time. Its roof reaches the knee of an adult - about one quarter of the height of the man in the couple when at the same distance. It drives toward the camera in the same lane and along the same path as the rover in @Video1, at a steady even speed, wheels turning, growing slowly as it comes closer. Exactly one rover. Clean crisp edges, a stable solid shape, no flicker, no shimmering, no morphing, no jitter.
+
+Keep everything else exactly as in @Video1: the same frames, the same camera move, framing and timing; the couple walking in the foreground, the pedestrians far away, the hedges, snow, river, parapet, the lane lines in the same places, the golden late-afternoon light. The hedges and snow stay perfectly still.
+
+Never copy the grey background or the composition of @image1. No on-screen text, labels, stickers or signs.
+
+Must not: a second rover, the plain back of the rover facing the camera, the rover leaving its lane, the rover changing size suddenly, hedges twitching, flicker.
